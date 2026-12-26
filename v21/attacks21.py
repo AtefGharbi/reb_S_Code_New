@@ -15,6 +15,7 @@ make_attack: same asset selection, window placement and departure draws as attac
     reset  "abrupt" (eq. (9a): bias returns to 0 at the end of the window) or "ramp" (bias decays to 0
            at the rate limit after the window; ground truth stays True while it is non-zero)
     dur    None (40 steps) or (lo, hi) uniform integer window length
+    onset  None (uniform over the horizon, eq. (9a)) or (lo, hi): uniform integer onset step in this range
     tau    "uniform" (eq. (10)) or "late" (tau = +tau_max, damage-directed)
     target "both", "soc" (no departure injection) or "dep" (departure injection only)
 
@@ -119,6 +120,8 @@ def make_attack(evs, bess, n_steps, A, X, rng, arng):
         L = A["duration"] if X.get("dur") is None else int(arng.integers(X["dur"][0], X["dur"][1] + 1))
         start = int(rng.integers(0, max(1, n_steps - A["duration"])))
         start = min(start, n_steps - 1)
+        if X.get("onset") is not None:
+            start = int(arng.integers(X["onset"][0], X["onset"][1] + 1))
         if target != "dep":
             ev_bias[i], ev_gt[i] = one(start, L)
         if tau_max > 0 and target != "soc":
@@ -129,6 +132,8 @@ def make_attack(evs, bess, n_steps, A, X, rng, arng):
     for b in b_ids:
         L = A["duration"] if X.get("dur") is None else int(arng.integers(X["dur"][0], X["dur"][1] + 1))
         start = int(rng.integers(0, max(1, n_steps - A["duration"])))
+        if X.get("onset") is not None:
+            start = int(arng.integers(X["onset"][0], X["onset"][1] + 1))
         if target != "dep":
             bess_bias[b], b_gt[b] = one(start, L)
     return dict(ev_bias=ev_bias, bess_bias=bess_bias, ev_attacked_gt=ev_gt, bess_attacked_gt=b_gt, tau=tau)

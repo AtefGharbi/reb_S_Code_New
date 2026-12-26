@@ -30,6 +30,7 @@ cfg keys (defaults in DEFAULT):
   -- plant realism --
   PLANT                per-asset true efficiency/capacity, command-tracking error, timestamp-compensated telemetry with up to 1.5 min of unknown jitter;
                        detectors and CUSUM then use nominal-model residuals from commanded power
+  plant_scale          multiplies the width of all plant uncertainties (0.5, 1, 2 in group Y)
   track_sd, latency    tracking-error s.d. (fraction of command); telemetry latency (fraction of a step, uniform)
   -- departures --
   legit_ext            (fraction, max_steps): legitimate, honestly reported extensions
@@ -68,7 +69,7 @@ DEFAULT = dict(CHECKPOINTS=[0, 40], REACTIVE_BD=False, DISCONNECT=False, NOISY_O
                gamma=GAMMA_RISK, buffer=BUFFER_SOC, kappa=0.6,
                reactive_mode="binary", reactive_latch=False, reactive_margin=0.05, reactive_derate=0.3,
                fixed_margin=0.05, fixed_derate=0.3, cusum_kh=None, detector="model",
-               attack=None, adaptive=None, PLANT=False, track_sd=0.03, latency=0.05,
+               attack=None, adaptive=None, PLANT=False, plant_scale=1.0, track_sd=0.03, latency=0.05,
                legit_ext=None, early_dep=None, coord_nominal=0, prior=None,
                terminal=False, cdeg=None, cev=0.0, deg_model="linear", seg_cost=None,
                fleet_fn=None, bess_fn=None, extra=None, feeder_max=FEEDER_MAX_KW,
@@ -207,11 +208,14 @@ def run_day(method, n_ev, n_bess, attack_cfg, seed, torch_model=None, cfg=None):
     # ---- plant realism ----
     _prng = np.random.default_rng(seed + 40013)
     PL = {}
+    ps = C["plant_scale"]                # 1: efficiencies 0.92-0.97, capacity +/-5%, tracking 3%, jitter 1.5 min
+    e_lo, e_hi, c_w = (0.92, 0.97, 0.05) if ps == 1.0 else (0.945 - 0.025 * ps, 0.945 + 0.025 * ps, 0.05 * ps)
+    C["track_sd"], C["latency"] = C["track_sd"] * ps, C["latency"] * ps
     if C["PLANT"]:
         for e in evs:
-            PL[("ev", e["id"])] = (_prng.uniform(0.92, 0.97), _prng.uniform(0.92, 0.97), e["cap_kwh"] * (1 + _prng.uniform(-0.05, 0.05)))
+            PL[("ev", e["id"])] = (_prng.uniform(e_lo, e_hi), _prng.uniform(e_lo, e_hi), e["cap_kwh"] * (1 + _prng.uniform(-c_w, c_w)))
         for b in bess:
-            PL[("b", b["id"])] = (_prng.uniform(0.92, 0.97), _prng.uniform(0.92, 0.97), b["cap_kwh"] * (1 + _prng.uniform(-0.05, 0.05)))
+            PL[("b", b["id"])] = (_prng.uniform(e_lo, e_hi), _prng.uniform(e_lo, e_hi), b["cap_kwh"] * (1 + _prng.uniform(-c_w, c_w)))
     _trng = np.random.default_rng(seed + 90007)
 
     class _Phi(dict):

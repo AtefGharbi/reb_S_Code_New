@@ -98,3 +98,18 @@ Run with Python 3.13, PyTorch 2.13.0 and PuLP 3.3.2 on two worker processes, so 
 One solve (condition `rolling, 100 EV / 20 BESS|CUSUM binary`, seed 3) had not proven optimality after 40 min. It was interrupted and CBC
 returned its best solution; re-solved separately, the same problem had a solution equal to the lower bound to the printed precision after 100 s.
 CBC has no time limit in this code, so a rerun can stop at this instance for a long time.
+
+## Additional experiments for manuscript V25 (group Y)
+```bash
+python3 exp21.py Y          # 2,960 runs
+python3 early_charging.py   # results/v21_early_charging.csv
+python3 stats_y.py          # results/v21_Y_stats.txt
+python3 stats_usage.py      # results/v21_usage_types.csv (no new runs; uses groups S and X)
+```
+- Y1: half, reference and double plant uncertainty without retuning, `plant_scale` in `sim21.py` (Table S25).
+- Y2: attack onset before arrival, around arrival or shortly before departure, `onset` in `attacks21.py` (Table S26).
+- Y3: re-optimization every 1, 4 and 8 h, moderate attack and ramp to 0.10; the 2 h values come from groups R, T4 and W (Table S27).
+- `stats_usage.py`: completion by usage type on the 33-bus feeder (Table S28).
+- `early_charging.py`: shift of charging when legitimate extensions are refused (Section S11-E).
+
+With `plant_scale` and `onset` at their defaults, `regress_v20.py` reports no mismatch (PyTorch 2.13.0).

@@ -1,0 +1,174 @@
+rolling|scale 0.5, attack|B1                               compl  32.0 tol1  66.0 unmet  18.09 max 28.2 cost  -130.68 FA  0.0 rec 0.00 fb 63/480 maxsolve 0.6
+rolling|scale 0.5, attack|B2+BD + m0 0.03                  compl 100.0 tol1 100.0 unmet   0.00 max  0.0 cost  -123.79 FA 13.5 rec 0.71 fb 70/480 maxsolve 0.3
+rolling|scale 0.5, attack|Fixed+BD 0.08                    compl 100.0 tol1 100.0 unmet   0.00 max  0.0 cost  -120.95 FA  0.0 rec 0.00 fb 77/480 maxsolve 0.2
+rolling|scale 0.5, attack|Graded CUSUM + m0 0.03           compl 100.0 tol1 100.0 unmet   0.00 max  0.0 cost  -123.73 FA  1.4 rec 0.25 fb 72/480 maxsolve 0.2
+rolling|scale 0.5, attack|REB-S (default)                  compl  92.5 tol1  99.5 unmet   0.17 max  1.2 cost  -117.59 FA 28.1 rec 0.81 fb 70/480 maxsolve 0.3
+rolling|scale 0.5, attack|REB-S-R + m0 0.03                compl 100.0 tol1 100.0 unmet   0.00 max  0.0 cost  -122.01 FA 21.1 rec 0.84 fb 73/480 maxsolve 0.3
+rolling|scale 0.5, attack|REB-S-R + m0 0.05                compl 100.0 tol1 100.0 unmet   0.00 max  0.0 cost  -119.88 FA 19.5 rec 0.84 fb 75/480 maxsolve 0.5
+rolling|scale 0.5, no attack|B1                            compl  38.0 tol1  87.0 unmet   2.09 max  2.3 cost  -131.01 FA  0.0 rec 0.00 fb 54/480 maxsolve 0.4
+rolling|scale 0.5, no attack|B2+BD + m0 0.03               compl  99.5 tol1 100.0 unmet   0.00 max  0.1 cost  -125.83 FA 14.0 rec 0.00 fb 65/480 maxsolve 0.5
+rolling|scale 0.5, no attack|Fixed+BD 0.08                 compl 100.0 tol1 100.0 unmet   0.00 max  0.0 cost  -121.13 FA  0.0 rec 0.00 fb 73/480 maxsolve 0.6
+rolling|scale 0.5, no attack|Graded CUSUM + m0 0.03        compl 100.0 tol1 100.0 unmet   0.00 max  0.0 cost  -124.85 FA  1.1 rec 0.00 fb 66/480 maxsolve 0.4
+rolling|scale 0.5, no attack|REB-S (default)               compl  91.5 tol1  99.5 unmet   0.18 max  1.7 cost  -122.52 FA 24.7 rec 0.00 fb 52/480 maxsolve 0.3
+rolling|scale 0.5, no attack|REB-S-R + m0 0.03             compl 100.0 tol1 100.0 unmet   0.00 max  0.0 cost  -123.96 FA 15.4 rec 0.00 fb 66/480 maxsolve 0.5
+rolling|scale 0.5, no attack|REB-S-R + m0 0.05             compl 100.0 tol1 100.0 unmet   0.00 max  0.0 cost  -121.79 FA 15.1 rec 0.00 fb 74/480 maxsolve 0.4
+rolling|scale 1.0, attack|B1                               compl  38.5 tol1  62.5 unmet  18.75 max 36.0 cost  -131.51 FA  0.0 rec 0.00 fb 62/480 maxsolve 0.3
+rolling|scale 1.0, attack|B2+BD + m0 0.03                  compl  95.5 tol1  98.0 unmet   0.28 max  2.3 cost  -123.66 FA 25.3 rec 0.71 fb 70/480 maxsolve 0.3
+rolling|scale 1.0, attack|Fixed+BD 0.08                    compl  99.5 tol1 100.0 unmet   0.02 max  0.7 cost  -121.69 FA  0.0 rec 0.00 fb 75/480 maxsolve 0.3
+rolling|scale 1.0, attack|Graded CUSUM + m0 0.03           compl  99.5 tol1 100.0 unmet   0.02 max  0.7 cost  -123.57 FA  3.5 rec 0.27 fb 76/480 maxsolve 0.3
+rolling|scale 1.0, attack|REB-S (default)                  compl  91.5 tol1  96.5 unmet   0.43 max  1.9 cost  -115.15 FA 42.4 rec 0.84 fb 66/480 maxsolve 0.2
+rolling|scale 1.0, attack|REB-S-R + m0 0.03                compl 100.0 tol1 100.0 unmet   0.00 max  0.0 cost  -122.52 FA 32.8 rec 0.86 fb 74/480 maxsolve 0.3
+rolling|scale 1.0, attack|REB-S-R + m0 0.05                compl 100.0 tol1 100.0 unmet   0.00 max  0.0 cost  -119.85 FA 32.1 rec 0.86 fb 78/480 maxsolve 0.2
+rolling|scale 1.0, no attack|B1                            compl  45.0 tol1  77.5 unmet   3.82 max  4.5 cost  -131.87 FA  0.0 rec 0.00 fb 54/480 maxsolve 0.2
+rolling|scale 1.0, no attack|B2+BD + m0 0.03               compl  96.5 tol1  98.5 unmet   0.19 max  2.5 cost  -125.99 FA 24.7 rec 0.00 fb 66/480 maxsolve 0.4
+rolling|scale 1.0, no attack|Fixed+BD 0.08                 compl 100.0 tol1 100.0 unmet   0.00 max  0.0 cost  -122.04 FA  0.0 rec 0.00 fb 70/480 maxsolve 0.2
+rolling|scale 1.0, no attack|Graded CUSUM + m0 0.03        compl  99.5 tol1 100.0 unmet   0.01 max  0.2 cost  -125.00 FA  4.6 rec 0.00 fb 70/480 maxsolve 0.4
+rolling|scale 1.0, no attack|REB-S (default)               compl  88.5 tol1  93.5 unmet   0.82 max  3.4 cost  -119.56 FA 39.4 rec 0.00 fb 56/480 maxsolve 0.3
+rolling|scale 1.0, no attack|REB-S-R + m0 0.03             compl  99.5 tol1 100.0 unmet   0.01 max  0.3 cost  -124.27 FA 28.1 rec 0.00 fb 69/480 maxsolve 0.4
+rolling|scale 1.0, no attack|REB-S-R + m0 0.05             compl 100.0 tol1 100.0 unmet   0.00 max  0.0 cost  -122.08 FA 29.0 rec 0.00 fb 76/480 maxsolve 0.4
+rolling|scale 2.0, attack|B1                               compl  36.5 tol1  53.0 unmet  21.33 max 30.4 cost  -132.46 FA  0.0 rec 0.00 fb 60/480 maxsolve 0.3
+rolling|scale 2.0, attack|B2+BD + m0 0.03                  compl  88.0 tol1  93.5 unmet   1.18 max  6.3 cost  -122.89 FA 40.5 rec 0.73 fb 70/480 maxsolve 0.2
+rolling|scale 2.0, attack|Fixed+BD 0.08                    compl  97.5 tol1  99.5 unmet   0.18 max  3.7 cost  -123.11 FA  0.0 rec 0.00 fb 69/480 maxsolve 0.3
+rolling|scale 2.0, attack|Graded CUSUM + m0 0.03           compl  95.0 tol1  97.0 unmet   0.50 max  5.6 cost  -124.37 FA 11.6 rec 0.30 fb 76/480 maxsolve 0.3
+rolling|scale 2.0, attack|REB-S (default)                  compl  93.0 tol1  94.0 unmet   0.86 max  5.4 cost  -111.76 FA 62.1 rec 0.86 fb 63/480 maxsolve 0.3
+rolling|scale 2.0, attack|REB-S-R + m0 0.03                compl  98.0 tol1  98.5 unmet   0.28 max  5.5 cost  -122.96 FA 52.8 rec 0.90 fb 76/480 maxsolve 0.3
+rolling|scale 2.0, attack|REB-S-R + m0 0.05                compl  99.5 tol1 100.0 unmet   0.01 max  0.3 cost  -120.07 FA 52.3 rec 0.90 fb 75/480 maxsolve 0.3
+rolling|scale 2.0, no attack|B1                            compl  47.0 tol1  65.5 unmet   6.90 max  7.8 cost  -133.33 FA  0.0 rec 0.00 fb 50/480 maxsolve 0.2
+rolling|scale 2.0, no attack|B2+BD + m0 0.03               compl  86.5 tol1  93.0 unmet   1.54 max  7.2 cost  -124.96 FA 40.1 rec 0.00 fb 69/480 maxsolve 0.5
+rolling|scale 2.0, no attack|Fixed+BD 0.08                 compl  98.5 tol1  99.5 unmet   0.04 max  1.1 cost  -123.68 FA  0.0 rec 0.00 fb 65/480 maxsolve 0.3
+rolling|scale 2.0, no attack|Graded CUSUM + m0 0.03        compl  94.0 tol1  98.5 unmet   0.45 max  5.6 cost  -125.77 FA 11.9 rec 0.00 fb 67/480 maxsolve 0.4
+rolling|scale 2.0, no attack|REB-S (default)               compl  89.0 tol1  93.5 unmet   1.08 max  4.8 cost  -113.28 FA 60.1 rec 0.00 fb 60/480 maxsolve 0.4
+rolling|scale 2.0, no attack|REB-S-R + m0 0.03             compl  97.5 tol1  98.5 unmet   0.21 max  2.2 cost  -124.24 FA 52.6 rec 0.00 fb 72/480 maxsolve 0.5
+rolling|scale 2.0, no attack|REB-S-R + m0 0.05             compl 100.0 tol1 100.0 unmet   0.00 max  0.0 cost  -122.01 FA 52.0 rec 0.00 fb 72/480 maxsolve 0.3
+two-stage|scale 0.5, attack|B1                             compl  26.0 tol1  59.0 unmet  16.54 max 29.2 cost  -133.19 FA  0.0 rec 0.00 fb 0/40 maxsolve 0.1
+two-stage|scale 0.5, attack|B2+BD + m0 0.03                compl 100.0 tol1 100.0 unmet   0.00 max  0.0 cost  -127.78 FA  2.0 rec 0.62 fb 0/40 maxsolve 0.1
+two-stage|scale 0.5, attack|Fixed+BD 0.08                  compl 100.0 tol1 100.0 unmet   0.00 max  0.0 cost  -123.56 FA  0.0 rec 0.00 fb 0/40 maxsolve 0.2
+two-stage|scale 0.5, attack|Graded CUSUM + m0 0.03         compl 100.0 tol1 100.0 unmet   0.00 max  0.0 cost  -127.87 FA  0.0 rec 0.04 fb 0/40 maxsolve 0.2
+two-stage|scale 0.5, attack|REB-S (default)                compl  85.5 tol1  97.0 unmet   0.65 max  1.8 cost  -125.16 FA 12.8 rec 0.67 fb 0/40 maxsolve 0.2
+two-stage|scale 0.5, attack|REB-S-R + m0 0.03              compl 100.0 tol1 100.0 unmet   0.00 max  0.0 cost  -125.71 FA  6.6 rec 0.74 fb 0/40 maxsolve 0.1
+two-stage|scale 0.5, attack|REB-S-R + m0 0.05              compl 100.0 tol1 100.0 unmet   0.00 max  0.0 cost  -123.39 FA  6.6 rec 0.74 fb 0/40 maxsolve 0.1
+two-stage|scale 0.5, no attack|B1                          compl  30.0 tol1  70.0 unmet   4.08 max  2.5 cost  -132.76 FA  0.0 rec 0.00 fb 0/40 maxsolve 0.2
+two-stage|scale 0.5, no attack|B2+BD + m0 0.03             compl 100.0 tol1 100.0 unmet   0.00 max  0.0 cost  -128.86 FA  1.5 rec 0.00 fb 0/40 maxsolve 0.1
+two-stage|scale 0.5, no attack|Fixed+BD 0.08               compl 100.0 tol1 100.0 unmet   0.00 max  0.0 cost  -123.17 FA  0.0 rec 0.00 fb 0/40 maxsolve 0.2
+two-stage|scale 0.5, no attack|Graded CUSUM + m0 0.03      compl 100.0 tol1 100.0 unmet   0.00 max  0.0 cost  -128.32 FA  0.0 rec 0.00 fb 0/40 maxsolve 0.1
+two-stage|scale 0.5, no attack|REB-S (default)             compl  87.5 tol1  98.5 unmet   0.38 max  1.3 cost  -127.93 FA 13.2 rec 0.00 fb 0/40 maxsolve 0.1
+two-stage|scale 0.5, no attack|REB-S-R + m0 0.03           compl 100.0 tol1 100.0 unmet   0.00 max  0.0 cost  -126.96 FA  7.4 rec 0.00 fb 0/40 maxsolve 0.1
+two-stage|scale 0.5, no attack|REB-S-R + m0 0.05           compl 100.0 tol1 100.0 unmet   0.00 max  0.0 cost  -124.64 FA  7.4 rec 0.00 fb 0/40 maxsolve 0.2
+two-stage|scale 1.0, attack|B1                             compl  32.5 tol1  49.5 unmet  19.45 max 30.3 cost  -132.66 FA  0.0 rec 0.00 fb 0/40 maxsolve 0.1
+two-stage|scale 1.0, attack|B2+BD + m0 0.03                compl  94.0 tol1  98.5 unmet   0.23 max  1.7 cost  -126.71 FA 16.3 rec 0.68 fb 0/40 maxsolve 0.2
+two-stage|scale 1.0, attack|Fixed+BD 0.08                  compl 100.0 tol1 100.0 unmet   0.00 max  0.0 cost  -123.15 FA  0.0 rec 0.00 fb 0/40 maxsolve 0.2
+two-stage|scale 1.0, attack|Graded CUSUM + m0 0.03         compl  96.5 tol1  99.5 unmet   0.12 max  1.3 cost  -127.05 FA  0.0 rec 0.08 fb 0/40 maxsolve 0.2
+two-stage|scale 1.0, attack|REB-S (default)                compl  83.5 tol1  94.0 unmet   0.92 max  2.5 cost  -122.11 FA 27.6 rec 0.71 fb 0/40 maxsolve 0.2
+two-stage|scale 1.0, attack|REB-S-R + m0 0.03              compl  99.0 tol1 100.0 unmet   0.01 max  0.2 cost  -124.81 FA 14.8 rec 0.72 fb 0/40 maxsolve 0.2
+two-stage|scale 1.0, attack|REB-S-R + m0 0.05              compl 100.0 tol1 100.0 unmet   0.00 max  0.0 cost  -122.49 FA 15.3 rec 0.74 fb 0/40 maxsolve 0.3
+two-stage|scale 1.0, no attack|B1                          compl  36.5 tol1  60.0 unmet   6.47 max  4.5 cost  -132.33 FA  0.0 rec 0.00 fb 0/40 maxsolve 0.2
+two-stage|scale 1.0, no attack|B2+BD + m0 0.03             compl  93.5 tol1  98.0 unmet   0.33 max  2.1 cost  -127.61 FA 14.7 rec 0.00 fb 0/40 maxsolve 0.2
+two-stage|scale 1.0, no attack|Fixed+BD 0.08               compl 100.0 tol1 100.0 unmet   0.00 max  0.0 cost  -122.62 FA  0.0 rec 0.00 fb 0/40 maxsolve 0.1
+two-stage|scale 1.0, no attack|Graded CUSUM + m0 0.03      compl  97.0 tol1  99.0 unmet   0.18 max  2.0 cost  -127.29 FA  0.0 rec 0.00 fb 0/40 maxsolve 0.1
+two-stage|scale 1.0, no attack|REB-S (default)             compl  86.5 tol1  95.5 unmet   0.80 max  3.0 cost  -123.73 FA 30.9 rec 0.00 fb 0/40 maxsolve 0.2
+two-stage|scale 1.0, no attack|REB-S-R + m0 0.03           compl  99.5 tol1 100.0 unmet   0.01 max  0.4 cost  -126.12 FA 13.2 rec 0.00 fb 0/40 maxsolve 0.2
+two-stage|scale 1.0, no attack|REB-S-R + m0 0.05           compl 100.0 tol1 100.0 unmet   0.00 max  0.0 cost  -123.60 FA 12.9 rec 0.00 fb 0/40 maxsolve 0.2
+two-stage|scale 2.0, attack|B1                             compl  37.0 tol1  43.5 unmet  23.28 max 30.9 cost  -131.28 FA  0.0 rec 0.00 fb 0/40 maxsolve 0.2
+two-stage|scale 2.0, attack|B2+BD + m0 0.03                compl  91.5 tol1  93.5 unmet   1.15 max  4.9 cost  -125.88 FA 36.7 rec 0.76 fb 0/40 maxsolve 0.2
+two-stage|scale 2.0, attack|Fixed+BD 0.08                  compl  97.0 tol1  98.5 unmet   0.23 max  2.8 cost  -122.97 FA  0.0 rec 0.00 fb 0/40 maxsolve 0.2
+two-stage|scale 2.0, attack|Graded CUSUM + m0 0.03         compl  90.5 tol1  93.0 unmet   1.03 max  4.5 cost  -125.07 FA  1.5 rec 0.13 fb 0/40 maxsolve 0.2
+two-stage|scale 2.0, attack|REB-S (default)                compl  88.0 tol1  93.5 unmet   1.37 max  5.9 cost  -117.71 FA 52.0 rec 0.76 fb 0/40 maxsolve 0.3
+two-stage|scale 2.0, attack|REB-S-R + m0 0.03              compl  93.5 tol1  96.5 unmet   0.54 max  3.5 cost  -122.96 FA 32.1 rec 0.82 fb 0/40 maxsolve 0.2
+two-stage|scale 2.0, attack|REB-S-R + m0 0.05              compl  98.5 tol1  99.5 unmet   0.11 max  2.4 cost  -120.77 FA 32.7 rec 0.82 fb 0/40 maxsolve 0.1
+two-stage|scale 2.0, no attack|B1                          compl  40.5 tol1  53.0 unmet  11.15 max  7.9 cost  -131.75 FA  0.0 rec 0.00 fb 0/40 maxsolve 0.2
+two-stage|scale 2.0, no attack|B2+BD + m0 0.03             compl  87.5 tol1  92.0 unmet   1.56 max  5.8 cost  -125.63 FA 39.7 rec 0.00 fb 0/40 maxsolve 0.2
+two-stage|scale 2.0, no attack|Fixed+BD 0.08               compl  97.5 tol1  99.0 unmet   0.18 max  2.5 cost  -122.10 FA  0.0 rec 0.00 fb 0/40 maxsolve 0.3
+two-stage|scale 2.0, no attack|Graded CUSUM + m0 0.03      compl  88.5 tol1  93.0 unmet   1.29 max  5.2 cost  -124.97 FA  2.2 rec 0.00 fb 0/40 maxsolve 0.2
+two-stage|scale 2.0, no attack|REB-S (default)             compl  88.0 tol1  93.5 unmet   1.43 max  6.4 cost  -117.46 FA 54.8 rec 0.00 fb 0/40 maxsolve 0.2
+two-stage|scale 2.0, no attack|REB-S-R + m0 0.03           compl  91.5 tol1  95.5 unmet   0.68 max  3.6 cost  -123.80 FA 36.8 rec 0.00 fb 0/40 maxsolve 0.2
+two-stage|scale 2.0, no attack|REB-S-R + m0 0.05           compl  97.5 tol1 100.0 unmet   0.08 max  0.8 cost  -121.50 FA 36.4 rec 0.00 fb 0/40 maxsolve 0.2
+rolling|onset around arrival|B1                            compl  70.5 tol1  74.0 unmet  16.65 max 26.6 cost  -131.27 FA  0.0 rec 0.00 fb 33/480 maxsolve 0.5
+rolling|onset around arrival|B2+BD                         compl  87.5 tol1  98.0 unmet   0.53 max  1.2 cost  -129.13 FA  1.7 rec 0.62 fb 44/480 maxsolve 0.4
+rolling|onset around arrival|Graded CUSUM                  compl  99.0 tol1 100.0 unmet   0.00 max  0.1 cost  -126.69 FA  1.7 rec 0.62 fb 66/480 maxsolve 0.4
+rolling|onset around arrival|REB-S (default)               compl  98.0 tol1  99.0 unmet   0.11 max  1.5 cost  -124.00 FA  3.4 rec 0.70 fb 56/480 maxsolve 0.2
+rolling|onset around arrival|REB-S-R                       compl 100.0 tol1 100.0 unmet   0.00 max  0.0 cost  -126.39 FA 13.8 rec 0.89 fb 65/480 maxsolve 0.4
+rolling|onset before arrival|B1                            compl  79.5 tol1  81.0 unmet  15.10 max 28.1 cost  -131.24 FA  0.0 rec 0.00 fb 20/480 maxsolve 0.6
+rolling|onset before arrival|B2+BD                         compl  96.5 tol1 100.0 unmet   0.11 max  1.0 cost  -129.74 FA  1.9 rec 0.71 fb 19/480 maxsolve 0.4
+rolling|onset before arrival|Graded CUSUM                  compl 100.0 tol1 100.0 unmet   0.00 max  0.0 cost  -128.35 FA  1.9 rec 0.71 fb 60/480 maxsolve 0.4
+rolling|onset before arrival|REB-S (default)               compl  99.5 tol1 100.0 unmet   0.00 max  0.0 cost  -124.32 FA 11.7 rec 0.69 fb 41/480 maxsolve 0.3
+rolling|onset before arrival|REB-S-R                       compl 100.0 tol1 100.0 unmet   0.00 max  0.0 cost  -127.19 FA 22.5 rec 0.92 fb 54/480 maxsolve 0.4
+rolling|onset before departure|B1                          compl  80.0 tol1  82.5 unmet  13.88 max 33.3 cost  -130.55 FA  0.0 rec 0.00 fb 20/480 maxsolve 0.4
+rolling|onset before departure|B2+BD                       compl  93.5 tol1  98.5 unmet   0.31 max  1.5 cost  -128.82 FA  1.5 rec 0.62 fb 22/480 maxsolve 0.4
+rolling|onset before departure|Graded CUSUM                compl 100.0 tol1 100.0 unmet   0.00 max  0.0 cost  -127.76 FA  1.5 rec 0.62 fb 58/480 maxsolve 0.4
+rolling|onset before departure|REB-S (default)             compl  95.0 tol1  99.5 unmet   0.21 max  1.4 cost  -126.36 FA  0.0 rec 0.59 fb 44/480 maxsolve 0.2
+rolling|onset before departure|REB-S-R                     compl 100.0 tol1 100.0 unmet   0.00 max  0.0 cost  -127.52 FA 10.8 rec 0.88 fb 57/480 maxsolve 0.4
+two-stage|onset around arrival|B1                          compl  83.5 tol1  85.0 unmet  11.37 max 22.3 cost  -133.39 FA  0.0 rec 0.00 fb 0/40 maxsolve 0.2
+two-stage|onset around arrival|B2+BD                       compl  97.5 tol1  99.5 unmet   0.17 max  2.2 cost  -132.32 FA  0.0 rec 0.43 fb 0/40 maxsolve 0.2
+two-stage|onset around arrival|Graded CUSUM                compl  99.5 tol1  99.5 unmet   0.05 max  2.2 cost  -130.51 FA  0.0 rec 0.43 fb 0/40 maxsolve 0.2
+two-stage|onset around arrival|REB-S (default)             compl  98.5 tol1  99.0 unmet   0.10 max  2.2 cost  -129.65 FA  0.0 rec 0.45 fb 0/40 maxsolve 0.2
+two-stage|onset around arrival|REB-S-R                     compl  99.5 tol1  99.5 unmet   0.05 max  2.2 cost  -130.00 FA  0.5 rec 0.70 fb 0/40 maxsolve 0.2
+two-stage|onset before arrival|B1                          compl  82.0 tol1  83.0 unmet  11.53 max 28.1 cost  -134.05 FA  0.0 rec 0.00 fb 0/40 maxsolve 0.2
+two-stage|onset before arrival|B2+BD                       compl  97.5 tol1  99.0 unmet   0.19 max  2.9 cost  -131.75 FA  0.0 rec 0.72 fb 0/40 maxsolve 0.1
+two-stage|onset before arrival|Graded CUSUM                compl  99.0 tol1  99.5 unmet   0.08 max  2.9 cost  -130.16 FA  0.0 rec 0.72 fb 0/40 maxsolve 0.2
+two-stage|onset before arrival|REB-S (default)             compl  97.0 tol1  97.0 unmet   0.48 max  3.0 cost  -126.56 FA  1.7 rec 0.67 fb 0/40 maxsolve 0.2
+two-stage|onset before arrival|REB-S-R                     compl  99.5 tol1  99.5 unmet   0.07 max  2.9 cost  -129.57 FA  2.2 rec 0.97 fb 0/40 maxsolve 0.2
+two-stage|onset before departure|B1                        compl  86.5 tol1  86.5 unmet  11.94 max 31.3 cost  -133.60 FA  0.0 rec 0.00 fb 0/40 maxsolve 0.2
+two-stage|onset before departure|B2+BD                     compl 100.0 tol1 100.0 unmet   0.00 max  0.0 cost  -133.60 FA  0.0 rec 0.00 fb 0/40 maxsolve 0.2
+two-stage|onset before departure|Graded CUSUM              compl 100.0 tol1 100.0 unmet   0.00 max  0.0 cost  -132.38 FA  0.0 rec 0.00 fb 0/40 maxsolve 0.1
+two-stage|onset before departure|REB-S (default)           compl 100.0 tol1 100.0 unmet   0.00 max  0.0 cost  -132.13 FA  0.0 rec 0.00 fb 0/40 maxsolve 0.2
+two-stage|onset before departure|REB-S-R                   compl 100.0 tol1 100.0 unmet   0.00 max  0.0 cost  -132.03 FA  0.4 rec 0.00 fb 0/40 maxsolve 0.2
+every 1 h|in-family|B1                                     compl  76.5 tol1  77.5 unmet  16.11 max 35.4 cost  -131.03 FA  0.0 rec 0.00 fb 45/960 maxsolve 0.6
+every 1 h|in-family|B2+BD                                  compl  94.0 tol1  99.0 unmet   0.31 max  1.8 cost  -128.86 FA  1.8 rec 0.69 fb 53/960 maxsolve 0.5
+every 1 h|in-family|Graded CUSUM                           compl 100.0 tol1 100.0 unmet   0.00 max  0.0 cost  -126.93 FA  1.8 rec 0.69 fb 119/960 maxsolve 0.4
+every 1 h|in-family|REB-S (default)                        compl  99.0 tol1 100.0 unmet   0.04 max  0.8 cost  -123.81 FA  6.4 rec 0.68 fb 106/960 maxsolve 0.3
+every 1 h|in-family|REB-S-R                                compl 100.0 tol1 100.0 unmet   0.00 max  0.0 cost  -125.97 FA 19.6 rec 0.92 fb 117/960 maxsolve 0.4
+every 1 h|ramp 0.10|B1                                     compl  68.0 tol1  68.0 unmet  28.52 max 35.3 cost  -149.25 FA  0.0 rec 0.00 fb 10/960 maxsolve 0.6
+every 1 h|ramp 0.10|B2+BD                                  compl  74.0 tol1  74.0 unmet   8.01 max  5.0 cost  -143.06 FA  1.6 rec 1.00 fb 17/960 maxsolve 0.5
+every 1 h|ramp 0.10|Graded CUSUM                           compl  75.5 tol1  75.5 unmet   3.04 max  2.0 cost  -144.22 FA  1.6 rec 1.00 fb 89/960 maxsolve 0.5
+every 1 h|ramp 0.10|REB-S (default)                        compl  82.0 tol1  82.0 unmet  10.02 max  9.4 cost  -138.66 FA  6.8 rec 0.31 fb 89/960 maxsolve 0.4
+every 1 h|ramp 0.10|REB-S-R                                compl  74.5 tol1  74.5 unmet   3.14 max  2.0 cost  -143.54 FA 20.7 rec 1.00 fb 93/960 maxsolve 0.5
+every 4 h|in-family|B1                                     compl  75.0 tol1  77.5 unmet  18.46 max 35.4 cost  -132.51 FA  0.0 rec 0.00 fb 15/240 maxsolve 0.3
+every 4 h|in-family|B2+BD                                  compl  91.5 tol1  98.5 unmet   0.43 max  1.7 cost  -130.76 FA  0.6 rec 0.64 fb 18/240 maxsolve 0.3
+every 4 h|in-family|Graded CUSUM                           compl 100.0 tol1 100.0 unmet   0.00 max  0.0 cost  -128.99 FA  0.6 rec 0.64 fb 32/240 maxsolve 0.4
+every 4 h|in-family|REB-S (default)                        compl  98.5 tol1  99.5 unmet   0.08 max  1.3 cost  -126.37 FA  6.2 rec 0.67 fb 28/240 maxsolve 0.2
+every 4 h|in-family|REB-S-R                                compl 100.0 tol1 100.0 unmet   0.00 max  0.0 cost  -128.19 FA 12.7 rec 0.90 fb 34/240 maxsolve 0.3
+every 4 h|ramp 0.10|B1                                     compl  64.5 tol1  65.0 unmet  31.42 max 38.1 cost  -143.79 FA  0.0 rec 0.00 fb 11/240 maxsolve 0.6
+every 4 h|ramp 0.10|B2+BD                                  compl  69.5 tol1  69.5 unmet   9.36 max  5.0 cost  -138.79 FA  0.7 rec 1.00 fb 8/240 maxsolve 0.6
+every 4 h|ramp 0.10|Graded CUSUM                           compl  70.0 tol1  70.5 unmet   3.71 max  2.0 cost  -139.39 FA  0.7 rec 1.00 fb 30/240 maxsolve 0.4
+every 4 h|ramp 0.10|REB-S (default)                        compl  76.0 tol1  77.5 unmet  11.75 max  9.3 cost  -136.78 FA  6.8 rec 0.32 fb 24/240 maxsolve 0.3
+every 4 h|ramp 0.10|REB-S-R                                compl  69.5 tol1  70.0 unmet   3.77 max  2.0 cost  -138.98 FA 14.1 rec 1.00 fb 32/240 maxsolve 0.4
+every 8 h|in-family|B1                                     compl  76.5 tol1  78.5 unmet  15.99 max 33.0 cost  -132.70 FA  0.0 rec 0.00 fb 7/120 maxsolve 0.1
+every 8 h|in-family|B2+BD                                  compl  92.5 tol1  97.5 unmet   0.42 max  2.1 cost  -131.14 FA  0.8 rec 0.64 fb 5/120 maxsolve 0.2
+every 8 h|in-family|Graded CUSUM                           compl  98.0 tol1 100.0 unmet   0.04 max  0.9 cost  -129.62 FA  0.8 rec 0.64 fb 10/120 maxsolve 0.1
+every 8 h|in-family|REB-S (default)                        compl  98.0 tol1  99.5 unmet   0.15 max  2.7 cost  -126.72 FA  6.5 rec 0.67 fb 8/120 maxsolve 0.2
+every 8 h|in-family|REB-S-R                                compl  99.5 tol1 100.0 unmet   0.03 max  0.9 cost  -128.73 FA  9.5 rec 0.91 fb 11/120 maxsolve 0.3
+every 8 h|ramp 0.10|B1                                     compl  63.5 tol1  64.0 unmet  30.85 max 39.1 cost  -140.28 FA  0.0 rec 0.00 fb 5/120 maxsolve 0.2
+every 8 h|ramp 0.10|B2+BD                                  compl  70.0 tol1  70.5 unmet   9.04 max  5.0 cost  -137.28 FA  0.0 rec 1.00 fb 2/120 maxsolve 0.1
+every 8 h|ramp 0.10|Graded CUSUM                           compl  71.5 tol1  72.0 unmet   3.58 max  2.0 cost  -136.30 FA  0.0 rec 1.00 fb 10/120 maxsolve 0.1
+every 8 h|ramp 0.10|REB-S (default)                        compl  79.5 tol1  80.0 unmet  11.26 max  9.2 cost  -134.21 FA  6.3 rec 0.33 fb 7/120 maxsolve 0.2
+every 8 h|ramp 0.10|REB-S-R                                compl  71.5 tol1  72.0 unmet   3.58 max  2.0 cost  -135.80 FA 11.2 rec 1.00 fb 10/120 maxsolve 0.2
+rolling|ramp 0.10|B1                                       compl  66.5 tol1  67.0 unmet  29.39 max 38.1 cost  -146.02 FA  0.0 rec 0.00 fb 14/480 maxsolve 0.4
+rolling|ramp 0.10|REB-S (default)                          compl  78.0 tol1  78.5 unmet  10.98 max  9.3 cost  -137.43 FA  6.8 rec 0.31 fb 55/480 maxsolve 0.4
+two-stage|ramp 0.10|B1                                     compl  77.5 tol1  77.5 unmet  18.13 max 28.1 cost  -140.66 FA  0.0 rec 0.00 fb 0/40 maxsolve 0.2
+two-stage|ramp 0.10|REB-S (default)                        compl  88.0 tol1  88.0 unmet   4.28 max 10.0 cost  -135.89 FA  0.0 rec 0.16 fb 0/40 maxsolve 0.2
+== contrasts
+two-stage scale 0.5 REB-S-R + m0 0.03 - B2+BD + m0 0.03 +0.00 [+0.00, +0.00]; p=nan cost +2.07 [+1.62, +2.53]; p=1.91e-06
+two-stage scale 0.5 REB-S-R + m0 0.03 - Fixed+BD 0.08 +0.00 [+0.00, +0.00]; p=nan cost -2.15 [-2.57, -1.74]; p=1.91e-06
+two-stage scale 1.0 REB-S-R + m0 0.03 - B2+BD + m0 0.03 +5.00 [+1.44, +8.56]; p=0.0156 cost +1.91 [+1.36, +2.45]; p=9.54e-06
+two-stage scale 1.0 REB-S-R + m0 0.03 - Fixed+BD 0.08 -1.00 [-3.09, +1.09]; p=1 cost -1.66 [-2.29, -1.04]; p=8.2e-05
+two-stage scale 2.0 REB-S-R + m0 0.03 - B2+BD + m0 0.03 +2.00 [-1.26, +5.26]; p=0.344 cost +2.91 [+1.92, +3.91]; p=2.67e-05
+two-stage scale 2.0 REB-S-R + m0 0.03 - Fixed+BD 0.08 -3.50 [-6.64, -0.36]; p=0.0625 cost +0.00 [-0.98, +0.99]; p=0.756
+two-stage onset before arrival REB-S-R - B2+BD +2.00 [+0.08, +3.92]; p=0.125 cost +2.18 [+1.87, +2.48]; p=1.91e-06 | REB-S - B2+BD -0.50 [-2.89, +1.89]; p=1
+two-stage onset around arrival REB-S-R - B2+BD +2.00 [+0.08, +3.92]; p=0.125 cost +2.32 [+2.02, +2.62]; p=1.91e-06 | REB-S - B2+BD +1.00 [-1.09, +3.09]; p=0.625
+two-stage onset before departure REB-S-R - B2+BD +0.00 [+0.00, +0.00]; p=nan cost +1.57 [+1.43, +1.71]; p=1.91e-06 | REB-S - B2+BD +0.00 [+0.00, +0.00]; p=nan
+rolling scale 0.5 REB-S-R + m0 0.03 - B2+BD + m0 0.03 +0.00 [+0.00, +0.00]; p=nan cost +1.78 [+0.67, +2.88]; p=0.00831
+rolling scale 0.5 REB-S-R + m0 0.03 - Fixed+BD 0.08 +0.00 [+0.00, +0.00]; p=nan cost -1.06 [-1.51, -0.62]; p=6.29e-05
+rolling scale 1.0 REB-S-R + m0 0.03 - B2+BD + m0 0.03 +4.50 [+0.95, +8.05]; p=0.0312 cost +1.14 [-0.01, +2.28]; p=0.0296
+rolling scale 1.0 REB-S-R + m0 0.03 - Fixed+BD 0.08 +0.50 [-0.55, +1.55]; p=1 cost -0.83 [-1.41, -0.25]; p=0.00831
+rolling scale 2.0 REB-S-R + m0 0.03 - B2+BD + m0 0.03 +10.00 [+5.44, +14.56]; p=0.000488 cost -0.06 [-1.85, +1.72]; p=0.756
+rolling scale 2.0 REB-S-R + m0 0.03 - Fixed+BD 0.08 +0.50 [-2.71, +3.71]; p=1 cost +0.15 [-1.00, +1.31]; p=0.452
+rolling onset before arrival REB-S-R - B2+BD +3.50 [+0.75, +6.25]; p=0.0312 cost +2.55 [+2.05, +3.05]; p=1.91e-06 | REB-S - B2+BD +3.00 [+0.33, +5.67]; p=0.0625
+rolling onset around arrival REB-S-R - B2+BD +12.50 [+7.98, +17.02]; p=3.05e-05 cost +2.73 [+1.92, +3.55]; p=1.91e-05 | REB-S - B2+BD +10.50 [+6.08, +14.92]; p=0.000336
+rolling onset before departure REB-S-R - B2+BD +6.50 [+3.36, +9.64]; p=0.000977 cost +1.31 [+0.66, +1.96]; p=0.000851 | REB-S - B2+BD +1.50 [-2.30, +5.30]; p=0.59
+every 1 h in-family REB-S-R - B2+BD +6.00 [+2.47, +9.53]; p=0.00391 cost +2.90 [+2.12, +3.68]; p=5.72e-06
+every 1 h ramp 0.10 REB-S-R - B2+BD +0.50 [-0.55, +1.55]; p=1 cost -0.48 [-1.73, +0.76]; p=0.349
+every 4 h in-family REB-S-R - B2+BD +8.50 [+5.01, +11.99]; p=0.000244 cost +2.57 [+1.84, +3.31]; p=2.67e-05
+every 4 h ramp 0.10 REB-S-R - B2+BD +0.00 [-2.15, +2.15]; p=1 cost -0.19 [-1.60, +1.22]; p=0.812
+every 8 h in-family REB-S-R - B2+BD +7.00 [+3.93, +10.07]; p=0.000488 cost +2.41 [+1.88, +2.93]; p=1.91e-06
+every 8 h ramp 0.10 REB-S-R - B2+BD +1.50 [-0.79, +3.79]; p=0.375 cost +1.48 [+1.01, +1.95]; p=9.54e-06
+all logged runs 25490 solves 348540 fallback 34878 nonoptimal final 0 two-stage fallbacks 700 of which network/measured 696
