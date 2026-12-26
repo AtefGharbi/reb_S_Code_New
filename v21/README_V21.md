@@ -15,7 +15,7 @@ python3 exp21.py P T5 T6        # realistic plant, false-alarm remedies, calibra
 python3 exp21.py D S            # degradation (segment model, rainflow), larger fleets, IEEE 33-bus, measured sessions
 python3 exp21.py C              # scalability timing (Table 4), one process at a time
 python3 detbench21.py           # static out-of-distribution detection benchmark
-python3 make_fig_policy.py      # Fig. 6 (V22 version; final: make_fig_policy_v23.py)
+python3 make_fig_policy.py      # Fig. 6 (V22 version; current: make_fig_policy_v24.py)
 ```
 
 Each group writes `results/v21_<GROUP>_raw.csv` (one row per run: cost, completion, unmet energy, largest shortfall,
@@ -62,12 +62,13 @@ python3 make_fig1_v23.py; python3 make_fig2_v23.py; python3 make_fig_policy_v23.
 - W5: history-based cross-check on the measured Palo Alto sessions (`prior="history"`; Section VII-I).
 
 `sim21.py` gained the two options named above; with both off, `regress_v20.py` gives the same output as before the change.
-Group W was run with PyTorch 2.16.0. With that version, `regress_v20.py` reports small differences from the archive in four
-Transformer/LSTM cases (individual rolling runs can differ by one EV); all cases without a learned detector match to round-off.
+The learned-detector runs of group W (REB-S rows) were repeated with PyTorch 2.13.0, the version of all other groups; completion was
+identical in all 240 runs. The other rows do not use PyTorch. With PyTorch 2.16.0, `regress_v20.py` reports small differences from the
+archive in four Transformer/LSTM cases (individual rolling runs can differ by one EV); all cases without a learned detector match to round-off.
 Group M3 is an earlier equal-budget run with derating and blending on; group M4 (Table 6) supersedes it.
 
-## Manuscript V24 (main paper + supplementary file)
-Table, figure and section numbers above refer to V24. No experiment or result changed. `make_fig_trust_v24.py` draws the
+## Manuscripts V24 and V25 (main paper + supplementary file)
+Table, figure and section numbers refer to both versions unless stated otherwise. `make_fig_trust_v24.py` draws the
 new Fig. 4 from the archived results (`../results/tau_cap_sweep_raw.csv`, `eps_*_raw.csv`, and `results/v21_R_raw.csv`).
 
 | Main paper | Results | | Supplementary file | Results |
@@ -75,8 +76,25 @@ new Fig. 4 from the archived results (`../results/tau_cap_sweep_raw.csv`, `eps_*
 | Tables 2-3 | V20 main runs | | Tables S3-S9, S14 | V20 runs (see the root README) |
 | Table 4 | group C | | Table S10 | `detbench21.py` |
 | Table 5 | groups R, M | | Tables S11-S13, S15 | groups R, M |
-| Tables 6-7, Fig. 6 | groups M4, W | | Table S16 | groups T, T4 |
-| Tables 8-9 | groups T, T4 | | Table S17 | group P |
-| Tables 10-11 | groups P, T6, W | | Table S18 | group D |
-| Table 12 | group S | | | |
-| Table 13 | group D | | | |
+| Tables 6-7, Fig. 6 | groups M4, W, X | | Table S16 | groups T, T4 |
+| Tables 8-9 | groups T, T4, X | | Table S17 | group P |
+| Tables 10-11 | groups P, T6, W, X | | Table S18 | group D |
+| Table 12 | groups S, X | | | |
+| Table 13 | groups D, X | | Tables S20-S24 | group X (with M4, W, T, T4) |
+
+## Additional experiments for manuscript V25 (group X)
+```bash
+python3 exp21.py X        # 6,060 runs
+python3 stats_x.py        # results/v21_X_stats.txt
+python3 make_fig_policy_v24.py   # Fig. 6
+```
+- X1: finer margin grid (0.03-0.12 SoC in steps of 0.01, together with groups M4 and W1) for the six EV-margin policies (Table 6, Fig. 6, Table S20).
+- X2: resetting alarm, latched alarm and fixed reserve with a 0.08 margin under all stress tests (Tables 8, S21, S22).
+- X3: margin-aware attacker, `adaptive="margin"` in `sim21.py`, class `MarginAware` in `attacks21.py` (Tables 8, 11, S23).
+- X4: recommended configuration, graded CUSUM and a resetting 0.08 alarm with 50/100 EVs, the 33-bus feeder, measured sessions and the
+  other degradation models (Tables 12, 13, S24).
+
+Run with Python 3.13, PyTorch 2.13.0 and PuLP 3.3.2 on two worker processes, so the solve times of this group are not comparable with Table 4.
+One solve (condition `rolling, 100 EV / 20 BESS|CUSUM binary`, seed 3) had not proven optimality after 40 min. It was interrupted and CBC
+returned its best solution; re-solved separately, the same problem had a solution equal to the lower bound to the printed precision after 100 s.
+CBC has no time limit in this code, so a rerun can stop at this instance for a long time.

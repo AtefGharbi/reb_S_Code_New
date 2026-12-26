@@ -25,7 +25,8 @@ cfg keys (defaults in DEFAULT):
                        CUSUM level statistic normalised to [0, 1]); used by REB-S only
   -- attacks --
   attack               dict passed to attacks21.make_attack (shape, sign, reset, ...)
-  adaptive             None | "whitebox": detector-aware, damage-directed attacker (attacks21.Adaptive)
+  adaptive             None | "whitebox": detector-aware attacker that stays below the CUSUM alarm (attacks21.Adaptive)
+                       | "margin": damage-maximising attacker without this constraint (attacks21.MarginAware)
   -- plant realism --
   PLANT                per-asset true efficiency/capacity, command-tracking error, timestamp-compensated telemetry with up to 1.5 min of unknown jitter;
                        detectors and CUSUM then use nominal-model residuals from commanded power
@@ -186,7 +187,7 @@ def run_day(method, n_ev, n_bess, attack_cfg, seed, torch_model=None, cfg=None):
         atk = attacks21.make_attack(evs, bess, N_STEPS, A, C["attack"], rng, np.random.default_rng(seed + 60029))
     ADV = None
     if C["adaptive"] and method != "nominal":
-        ADV = attacks21.Adaptive(C["adaptive"], atk, A, method, C, torch_model, evs, bess, ck, ch)
+        ADV = (attacks21.MarginAware if C["adaptive"] == "margin" else attacks21.Adaptive)(C["adaptive"], atk, A, method, C, torch_model, evs, bess, ck, ch)
 
     # coordinated attack on the nominal (booking) channel
     _crng = np.random.default_rng(seed + 70001)
