@@ -1,11 +1,11 @@
 # REB-S Simulation Code
 
 **Numbering.** The table, figure and section numbers in the V20 part of this file refer to an earlier manuscript version.
-In manuscript V24: Appendix Table A1 = Table S1; B1 = S5; C1 = S14; D1-D2 = S6-S7; Table 3 = Table 2; Table 4 = Table 3;
+In manuscript V25 (and V24): Appendix Table A1 = Table S1; B1 = S5; C1 = S14; D1-D2 = S6-S7; Table 3 = Table 2; Table 4 = Table 3;
 Table 10 = S11; Table 11 = S12; Table 12 = Table 5; Table 13 = S13; Fig. 6 (ROC/PR) = Fig. 5. See `v21/README_V21.md` for the current map.
 
 > **Current results are in `v21/`** (see `v21/README_V21.md`): infeasible-solve fallback, IEEE 33-bus feeder, measured
-> charging sessions, stress tests, and control experiments. The rolling re-optimization results in the root `results/`
+> charging sessions, stress tests, control experiments (group W), and the additional V25 experiments (groups X and Y). The rolling re-optimization results in the root `results/`
 > folder (V20) are **superseded**, because infeasible solves were not checked in that version. The two-stage results still hold.
 
 Reference implementation used to generate every table and figure in the
@@ -19,6 +19,9 @@ significance testing, two ablation studies, a tau_cap sensitivity sweep,
 and a properly separated train/validation/test calibration protocol).
 
 ## IMPORTANT — synthetic data
+This section describes the code in the root folder. The folder `v21/` adds the IEEE 33-bus feeder and measured City of Palo Alto
+charging sessions.
+
 `network.py` generates synthetic fleet/feeder parameters representative of
 the case study described in the paper. It is NOT real utility data and NOT
 a recognized public test feeder (e.g. IEEE 33-bus) or public EV mobility
@@ -130,8 +133,8 @@ responding to a second, more detailed review, made these further changes:
   detection-comparison claim reworded to be exact rather than favorable.
 
 ## Limitations of the V20 code in the root folder
-Some of these were addressed in `v21/` (IEEE 33-bus feeder, measured sessions, re-optimization every 2 h,
-depth-aware degradation). Section numbers below refer to an earlier manuscript version.
+Some of these were addressed in `v21/` (IEEE 33-bus feeder, measured sessions, re-optimization every 1 to 8 h,
+depth-aware degradation, unseen and adaptive attacks). Section numbers below refer to an earlier manuscript version.
 - Still synthetic data throughout — not a recognized public test feeder or
   public EV mobility dataset, and not real utility data.
 - Only 2 re-optimization checkpoints per day, so sub-checkpoint detection

@@ -73,14 +73,31 @@ new Fig. 4 from the archived results (`../results/tau_cap_sweep_raw.csv`, `eps_*
 
 | Main paper | Results | | Supplementary file | Results |
 |---|---|---|---|---|
-| Tables 2-3 | V20 main runs | | Tables S3-S9, S14 | V20 runs (see the root README) |
-| Table 4 | group C | | Table S10 | `detbench21.py` |
-| Table 5 | groups R, M | | Tables S11-S13, S15 | groups R, M |
-| Tables 6-7, Fig. 6 | groups M4, W, X | | Table S16 | groups T, T4 |
-| Tables 8-9 | groups T, T4, X | | Table S17 | group P |
-| Tables 10-11 | groups P, T6, W, X | | Table S18 | group D |
-| Table 12 | groups S, X | | | |
-| Table 13 | groups D, X | | Tables S20-S24 | group X (with M4, W, T, T4) |
+| Tables 2-3, Fig. 2 | V20 main runs | | Tables S3-S9, S14 | V20 runs (see the root README) |
+| Fig. 4 | V20 sweeps, group R | | Table S10 | `detbench21.py` |
+| Table 4 | group C | | Tables S11-S13, S15 | groups R, M (two-stage rows: V20 runs) |
+| Table 5 | groups R, M | | Table S16 | groups T, T4 |
+| Tables 6-7, Fig. 6 | groups M4, R, W, X | | Table S17 | group P |
+| Tables 8-9 | groups T, T4, X | | Table S18 | group D |
+| Tables 10-11 | groups P, T6, W, X | | Tables S20-S24 | group X (with M4, W, T, T4, S, D) |
+| Table 12 | groups S, X | | Tables S25-S27 | group Y (2 h values of S27: groups R, T4, W) |
+| Table 13 | groups D, X | | Table S28 | `stats_usage.py` (groups S and X) |
+
+### Runs in this folder
+
+| Group | Runs | Content |
+|---|---|---|
+| R | 1,260 | corrected results with re-optimization every 2 h |
+| M, M3, M4 | 860 + 1,600 + 1,600 | response-parameter sweeps, terminal BESS state, and equal-budget margin policies (M3 is superseded by M4) |
+| T, T4, T5, T6 | 2,840 + 1,440 + 640 + 1,200 | attacks, recommended configuration (exact and realistic plant), model-error reserve |
+| P | 2,560 | realistic plant, false-alarm remedies, score calibration, legitimate extensions and early departures |
+| D | 405 | degradation models (360 runs) and an earlier timing pass of the 45 group C cases (not used in Table 4) |
+| S | 780 | larger fleets, IEEE 33-bus feeder, measured sessions |
+| C | 45 | solve times |
+| W | 1,240 | control experiments |
+| X | 6,060 | finer margin grid, equal-margin stress tests, margin-aware attacker, recommended configuration at scale |
+| Y | 2,960 | plant uncertainty, attack onset, re-optimization interval |
+| **Total** | **25,490** | 348,540 MILP solves, of which 34,878 used the elastic fallback |
 
 ## Additional experiments for manuscript V25 (group X)
 ```bash
