@@ -1,10 +1,12 @@
+import os
+ROOT = os.path.dirname(os.path.abspath(__file__))
 import numpy as np
 import pandas as pd
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 
-df = pd.read_csv("/home/claude/reb_s_code/results/table2_summary.csv").set_index("method")
+df = pd.read_csv(os.path.join(ROOT, "results/table2_summary.csv")).set_index("method")
 methods = ["nominal", "unaware", "reactive", "rebs"]
 labels_disp = {"nominal": "Nominal", "unaware": "Attack-unaware", "reactive": "Reactive (CUSUM)", "rebs": "REB-S"}
 colors = {"nominal": "#8DA0C4", "unaware": "#B5482A", "reactive": "#B08968", "rebs": "#1F3864"}
@@ -50,6 +52,6 @@ ax.set_title("Multi-metric comparison (outer = better; each axis min-max\nnormal
 ax.legend(loc="upper right", bbox_to_anchor=(1.32, 1.12), fontsize=9)
 
 plt.tight_layout()
-plt.savefig("/home/claude/reb_s_code/figures/radar_comparison.png", dpi=200, bbox_inches="tight")
+plt.savefig(os.path.join(ROOT, "figures/radar_comparison.png"), dpi=200, bbox_inches="tight")
 print("saved radar chart")
 print(Mn.round(2))

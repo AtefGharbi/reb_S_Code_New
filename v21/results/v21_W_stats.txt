@@ -1,0 +1,123 @@
+rolling|test|CUSUM binary latched|0.03                                         B2+BD     compl  93.00 sd  8.0 tol1  95.00 unmet   0.76 maxs  3.0 cost  -130.32 EFC 1.763 rec 0.69
+rolling|test|CUSUM binary latched|0.05                                         B2+BD     compl  96.50 sd  6.7 tol1 100.00 unmet   0.13 maxs  1.0 cost  -129.39 EFC 1.761 rec 0.69
+rolling|test|CUSUM binary latched|0.08                                         B2+BD     compl  99.00 sd  3.1 tol1 100.00 unmet   0.02 maxs  0.4 cost  -128.26 EFC 1.763 rec 0.69
+rolling|test|CUSUM binary latched|0.12                                         B2+BD     compl  99.50 sd  2.2 tol1 100.00 unmet   0.01 maxs  0.2 cost  -126.09 EFC 1.761 rec 0.69
+rolling|val|CUSUM binary latched|0.03                                          B2+BD     compl  94.00 sd  8.2 tol1  96.50 unmet   0.44 maxs  3.0 cost  -129.15 EFC 1.762 rec 0.71
+rolling|val|CUSUM binary latched|0.05                                          B2+BD     compl  98.00 sd  4.1 tol1 100.00 unmet   0.07 maxs  1.0 cost  -128.05 EFC 1.762 rec 0.71
+rolling|val|CUSUM binary latched|0.08                                          B2+BD     compl  99.50 sd  2.2 tol1 100.00 unmet   0.01 maxs  0.2 cost  -126.98 EFC 1.761 rec 0.71
+rolling|val|CUSUM binary latched|0.12                                          B2+BD     compl  99.50 sd  2.2 tol1 100.00 unmet   0.01 maxs  0.2 cost  -125.41 EFC 1.760 rec 0.71
+two-stage|test|CUSUM binary latched|0.03                                       B2+BD     compl  98.00 sd  5.2 tol1  99.00 unmet   0.15 maxs  1.8 cost  -133.42 EFC 2.019 rec 0.58
+two-stage|test|CUSUM binary latched|0.05                                       B2+BD     compl  99.00 sd  3.1 tol1  99.50 unmet   0.09 maxs  1.8 cost  -133.01 EFC 2.019 rec 0.58
+two-stage|test|CUSUM binary latched|0.08                                       B2+BD     compl  99.00 sd  3.1 tol1  99.50 unmet   0.09 maxs  1.8 cost  -132.40 EFC 2.019 rec 0.58
+two-stage|test|CUSUM binary latched|0.12                                       B2+BD     compl  99.00 sd  3.1 tol1  99.50 unmet   0.09 maxs  1.8 cost  -131.57 EFC 2.019 rec 0.58
+two-stage|val|CUSUM binary latched|0.03                                        B2+BD     compl  97.50 sd  4.4 tol1  98.50 unmet   0.24 maxs  2.8 cost  -131.55 EFC 2.017 rec 0.65
+two-stage|val|CUSUM binary latched|0.05                                        B2+BD     compl  98.00 sd  4.1 tol1  99.50 unmet   0.10 maxs  1.2 cost  -131.13 EFC 2.017 rec 0.65
+two-stage|val|CUSUM binary latched|0.08                                        B2+BD     compl  98.50 sd  3.7 tol1  99.50 unmet   0.07 maxs  1.2 cost  -130.50 EFC 2.017 rec 0.65
+two-stage|val|CUSUM binary latched|0.12                                        B2+BD     compl  98.50 sd  3.7 tol1  99.50 unmet   0.07 maxs  1.2 cost  -129.65 EFC 2.017 rec 0.65
+rolling|combined|Fixed+BD 0.08                                                 Fixed+BD  compl  96.00 sd  6.8 tol1  97.00 unmet   0.94 maxs 17.3 cost   -39.99 EFC 0.189 rec 0.00
+rolling|realistic plant, attack|Fixed+BD 0.08                                  Fixed+BD  compl  99.50 sd  2.2 tol1 100.00 unmet   0.02 maxs  0.7 cost  -121.69 EFC 1.776 rec 0.00
+rolling|realistic plant, no attack|Fixed+BD 0.08                               Fixed+BD  compl 100.00 sd  0.0 tol1 100.00 unmet   0.00 maxs  0.0 cost  -122.04 EFC 1.771 rec 0.00
+two-stage|combined|Fixed+BD 0.08                                               Fixed+BD  compl  96.50 sd  5.9 tol1  97.00 unmet   1.07 maxs 14.8 cost   -40.08 EFC 0.188 rec 0.00
+two-stage|realistic plant, attack|Fixed+BD 0.08                                Fixed+BD  compl 100.00 sd  0.0 tol1 100.00 unmet   0.00 maxs  0.0 cost  -123.15 EFC 2.011 rec 0.00
+two-stage|realistic plant, no attack|Fixed+BD 0.08                             Fixed+BD  compl 100.00 sd  0.0 tol1 100.00 unmet   0.00 maxs  0.0 cost  -122.62 EFC 2.010 rec 0.00
+rolling|realistic plant, adaptive 0.06|B2+BD + m0 0.03                         B2+BD     compl  97.00 sd  5.7 tol1  98.00 unmet   0.22 maxs  2.5 cost  -126.83 EFC 1.754 rec 0.40
+rolling|realistic plant, adaptive 0.06|Fixed+BD 0.08                           Fixed+BD  compl  94.50 sd  7.6 tol1  98.50 unmet   0.28 maxs  2.4 cost  -139.34 EFC 1.789 rec 0.00
+rolling|realistic plant, adaptive 0.06|Graded CUSUM + m0 0.03                  B2+BD     compl  99.50 sd  2.2 tol1 100.00 unmet   0.01 maxs  0.5 cost  -128.43 EFC 1.779 rec 0.16
+rolling|realistic plant, adaptive 0.06|REB-S-R (augmented) + m0 0.03           REB-S     compl 100.00 sd  0.0 tol1 100.00 unmet   0.00 maxs  0.0 cost  -127.47 EFC 1.779 rec 0.91
+rolling|realistic plant, ramp 0.06|B2+BD + m0 0.03                             B2+BD     compl  95.50 sd  6.9 tol1  97.50 unmet   0.34 maxs  2.8 cost  -129.99 EFC 1.742 rec 0.98
+rolling|realistic plant, ramp 0.06|Fixed+BD 0.08                               Fixed+BD  compl  96.00 sd  6.0 tol1  98.50 unmet   0.21 maxs  1.7 cost  -130.29 EFC 1.774 rec 0.00
+rolling|realistic plant, ramp 0.06|Graded CUSUM + m0 0.03                      B2+BD     compl  98.00 sd  4.1 tol1  98.50 unmet   0.13 maxs  1.7 cost  -131.10 EFC 1.774 rec 0.54
+rolling|realistic plant, ramp 0.06|REB-S-R (augmented) + m0 0.03               REB-S     compl  98.00 sd  5.2 tol1  99.50 unmet   0.11 maxs  1.7 cost  -130.43 EFC 1.775 rec 0.96
+rolling|realistic plant, ramp 0.10|B2+BD + m0 0.03                             B2+BD     compl  70.50 sd 11.5 tol1  72.50 unmet   4.13 maxs  6.0 cost  -134.21 EFC 1.742 rec 0.99
+rolling|realistic plant, ramp 0.10|Fixed+BD 0.08                               Fixed+BD  compl  72.50 sd  9.7 tol1  73.00 unmet   3.63 maxs  5.7 cost  -135.63 EFC 1.777 rec 0.00
+rolling|realistic plant, ramp 0.10|Graded CUSUM + m0 0.03                      B2+BD     compl  93.00 sd  6.6 tol1  97.50 unmet   0.39 maxs  2.8 cost  -136.77 EFC 1.780 rec 0.95
+rolling|realistic plant, ramp 0.10|REB-S-R (augmented) + m0 0.03               REB-S     compl  94.50 sd  7.6 tol1  98.50 unmet   0.32 maxs  2.7 cost  -135.59 EFC 1.777 rec 0.99
+two-stage|realistic plant, adaptive 0.06|B2+BD + m0 0.03                       B2+BD     compl  95.50 sd  7.6 tol1  98.50 unmet   0.25 maxs  1.8 cost  -127.54 EFC 1.966 rec 0.47
+two-stage|realistic plant, adaptive 0.06|Fixed+BD 0.08                         Fixed+BD  compl  98.00 sd  4.1 tol1  99.00 unmet   0.15 maxs  1.2 cost  -129.19 EFC 2.017 rec 0.00
+two-stage|realistic plant, adaptive 0.06|Graded CUSUM + m0 0.03                B2+BD     compl  96.50 sd  6.7 tol1  99.00 unmet   0.15 maxs  1.1 cost  -130.36 EFC 2.013 rec 0.19
+two-stage|realistic plant, adaptive 0.06|REB-S-R (augmented) + m0 0.03         REB-S     compl  99.50 sd  2.2 tol1 100.00 unmet   0.01 maxs  0.3 cost  -128.93 EFC 2.014 rec 0.62
+two-stage|realistic plant, ramp 0.06|B2+BD + m0 0.03                           B2+BD     compl  92.50 sd  8.5 tol1  97.50 unmet   0.43 maxs  2.7 cost  -130.47 EFC 1.989 rec 0.99
+two-stage|realistic plant, ramp 0.06|Fixed+BD 0.08                             Fixed+BD  compl  98.00 sd  4.1 tol1  99.50 unmet   0.11 maxs  1.3 cost  -127.30 EFC 2.019 rec 0.00
+two-stage|realistic plant, ramp 0.06|Graded CUSUM + m0 0.03                    B2+BD     compl  95.50 sd  6.0 tol1  97.50 unmet   0.29 maxs  2.7 cost  -130.02 EFC 2.019 rec 0.40
+two-stage|realistic plant, ramp 0.06|REB-S-R (augmented) + m0 0.03             REB-S     compl  98.50 sd  3.7 tol1  99.00 unmet   0.16 maxs  2.7 cost  -128.91 EFC 2.020 rec 0.91
+two-stage|realistic plant, ramp 0.10|B2+BD + m0 0.03                           B2+BD     compl  87.50 sd  9.1 tol1  93.00 unmet   1.79 maxs  6.8 cost  -132.91 EFC 1.991 rec 0.99
+two-stage|realistic plant, ramp 0.10|Fixed+BD 0.08                             Fixed+BD  compl  93.00 sd  5.7 tol1  94.50 unmet   1.25 maxs  5.1 cost  -130.33 EFC 2.024 rec 0.00
+two-stage|realistic plant, ramp 0.10|Graded CUSUM + m0 0.03                    B2+BD     compl  93.00 sd  6.6 tol1  96.50 unmet   0.81 maxs  6.8 cost  -132.45 EFC 2.025 rec 0.94
+two-stage|realistic plant, ramp 0.10|REB-S-R (augmented) + m0 0.03             REB-S     compl  95.50 sd  5.1 tol1  97.50 unmet   0.68 maxs  6.8 cost  -131.47 EFC 2.027 rec 0.99
+rolling|exact plant, ramp 0.10|B2+BD                                           B2+BD     compl  73.00 sd  9.8 tol1  74.00 unmet   8.00 maxs  5.0 cost  -139.51 EFC 1.736 rec 1.00
+rolling|exact plant, ramp 0.10|Fixed+BD 0.08                                   Fixed+BD  compl  72.50 sd  9.7 tol1  73.00 unmet   3.37 maxs  2.0 cost  -136.33 EFC 1.770 rec 0.00
+rolling|exact plant, ramp 0.10|Graded CUSUM                                    B2+BD     compl  73.50 sd  9.9 tol1  73.50 unmet   3.24 maxs  2.0 cost  -141.52 EFC 1.769 rec 1.00
+rolling|exact plant, ramp 0.10|REB-S-R                                         REB-S     compl  73.00 sd  9.8 tol1  73.00 unmet   3.30 maxs  2.0 cost  -140.78 EFC 1.769 rec 1.00
+two-stage|exact plant, ramp 0.10|B2+BD                                         B2+BD     compl  92.50 sd  7.2 tol1  93.50 unmet   2.50 maxs 10.0 cost  -138.31 EFC 2.007 rec 1.00
+two-stage|exact plant, ramp 0.10|Fixed+BD 0.08                                 Fixed+BD  compl  93.00 sd  7.3 tol1  94.50 unmet   0.78 maxs  2.0 cost  -131.01 EFC 2.033 rec 0.00
+two-stage|exact plant, ramp 0.10|Graded CUSUM                                  B2+BD     compl  93.00 sd  7.3 tol1  94.50 unmet   1.28 maxs 10.0 cost  -137.14 EFC 2.032 rec 1.00
+two-stage|exact plant, ramp 0.10|REB-S-R                                       REB-S     compl  93.00 sd  7.3 tol1  94.50 unmet   1.28 maxs 10.0 cost  -136.87 EFC 2.032 rec 1.00
+rolling|Palo Alto, oracle nominal + history cross-check, attack                B2+BD     compl  79.75 sd  8.7 tol1  83.50 unmet  13.45 maxs 40.4 cost   -74.94 EFC 1.560 rec 0.57
+rolling|Palo Alto, oracle nominal + history cross-check, attack                REB-S     compl  79.50 sd  8.1 tol1  83.75 unmet  13.60 maxs 40.4 cost   -68.61 EFC 1.550 rec 0.67
+rolling|Palo Alto, oracle nominal + history cross-check, no attack             B2+BD     compl  93.00 sd  5.7 tol1  94.00 unmet   7.27 maxs 40.4 cost   -74.56 EFC 1.558 rec 0.00
+rolling|Palo Alto, oracle nominal + history cross-check, no attack             REB-S     compl  93.00 sd  5.7 tol1  94.00 unmet   7.27 maxs 40.4 cost   -72.55 EFC 1.559 rec 0.00
+two-stage|Palo Alto, oracle nominal + history cross-check, attack              B2+BD     compl  78.50 sd  8.9 tol1  81.50 unmet  14.30 maxs 40.4 cost   -76.80 EFC 1.665 rec 0.55
+two-stage|Palo Alto, oracle nominal + history cross-check, attack              REB-S     compl  78.75 sd  8.9 tol1  81.75 unmet  14.25 maxs 40.4 cost   -73.36 EFC 1.663 rec 0.64
+two-stage|Palo Alto, oracle nominal + history cross-check, no attack           B2+BD     compl  93.00 sd  5.7 tol1  94.00 unmet   7.27 maxs 40.4 cost   -75.20 EFC 1.659 rec 0.00
+two-stage|Palo Alto, oracle nominal + history cross-check, no attack           REB-S     compl  93.00 sd  5.7 tol1  94.00 unmet   7.27 maxs 40.4 cost   -74.49 EFC 1.659 rec 0.00
+two-stage graded CUSUM 0.08 - latched 0.08 compl +0.50 [-0.55, +1.55]; p=1 cost +1.43 [+1.16, +1.71]; p=1.91e-06 unmet -0.06 [-0.17, +0.06]; p=1
+two-stage graded CUSUM 0.08 - latched 0.12 compl +0.50 [-0.55, +1.55]; p=1 cost +0.61 [+0.14, +1.07]; p=0.0215 unmet -0.06 [-0.17, +0.06]; p=1
+two-stage graded CUSUM 0.12 - latched 0.12 compl +0.50 [-0.55, +1.55]; p=1 cost +2.15 [+1.73, +2.57]; p=1.91e-06 unmet -0.06 [-0.17, +0.06]; p=1
+two-stage graded CUSUM 0.05 - latched 0.05 compl +0.50 [-0.55, +1.55]; p=1 cost +0.90 [+0.72, +1.07]; p=1.91e-06 unmet -0.06 [-0.17, +0.06]; p=1
+two-stage latched 0.08 - reset 0.08 +0.00 [+0.00, +0.00]; p=nan cost +0.00 [+0.00, +0.00]; p=nan
+two-stage fixed 0.08 - latched 0.08 +1.00 [-0.44, +2.44]; p=0.5 cost +8.01 [+7.48, +8.53]; p=1.91e-06
+two-stage latched 0.12 - reset 0.08 +0.00 [+0.00, +0.00]; p=nan cost +0.83 [+0.59, +1.06]; p=1.53e-05
+two-stage fixed 0.08 - latched 0.12 +1.00 [-0.44, +2.44]; p=0.5 cost +7.18 [+6.44, +7.93]; p=1.91e-06
+two-stage realistic plant, attack REB-S-R (augmented) + m0 - fixed 0.08 -1.00 [-3.09, +1.09]; p=1 cost -1.66 [-2.29, -1.04]; p=8.2e-05
+two-stage realistic plant, attack Graded CUSUM + m0 - fixed 0.08 -3.50 [-6.64, -0.36]; p=0.0625 cost -3.91 [-4.60, -3.22]; p=1.91e-06
+two-stage realistic plant, no attack REB-S-R (augmented) + m0 - fixed 0.08 -0.50 [-1.55, +0.55]; p=1 cost -3.50 [-4.16, -2.84]; p=1.91e-06
+two-stage realistic plant, no attack Graded CUSUM + m0 - fixed 0.08 -3.00 [-5.67, -0.33]; p=0.0625 cost -4.67 [-5.39, -3.95]; p=1.91e-06
+two-stage combined REB-S-R (augmented) + m0 - fixed 0.08 +0.00 [-2.15, +2.15]; p=1 cost -1.66 [-1.94, -1.37]; p=1.91e-06
+two-stage combined Graded CUSUM + m0 - fixed 0.08 -4.00 [-7.19, -0.81]; p=0.0312 cost -3.88 [-4.22, -3.55]; p=1.91e-06
+two-stage realistic plant, ramp 0.06 REB-S-R (augmented) + m0 0.03 - Fixed+BD 0.08 +0.50 [-2.33, +3.33]; p=1 cost -1.61 [-2.28, -0.93]; p=0.000168
+two-stage realistic plant, ramp 0.06 REB-S-R (augmented) + m0 0.03 - B2+BD + m0 0.03 +6.00 [+1.87, +10.13]; p=0.00781 cost +1.56 [+0.86, +2.26]; p=0.000586
+two-stage realistic plant, ramp 0.06 Graded CUSUM + m0 0.03 - Fixed+BD 0.08 -2.50 [-6.18, +1.18]; p=0.273 cost -2.72 [-3.34, -2.11]; p=1.91e-06
+two-stage realistic plant, ramp 0.06 Graded CUSUM + m0 0.03 - B2+BD + m0 0.03 +3.00 [+0.33, +5.67]; p=0.0625 cost +0.45 [-0.07, +0.96]; p=0.216
+two-stage realistic plant, ramp 0.10 REB-S-R (augmented) + m0 0.03 - Fixed+BD 0.08 +2.50 [-0.07, +5.07]; p=0.125 cost -1.14 [-1.84, -0.43]; p=0.00233
+two-stage realistic plant, ramp 0.10 REB-S-R (augmented) + m0 0.03 - B2+BD + m0 0.03 +8.00 [+3.81, +12.19]; p=0.000977 cost +1.44 [+0.67, +2.21]; p=0.00169
+two-stage realistic plant, ramp 0.10 Graded CUSUM + m0 0.03 - Fixed+BD 0.08 +0.00 [-3.40, +3.40]; p=1 cost -2.12 [-3.05, -1.20]; p=0.000134
+two-stage realistic plant, ramp 0.10 Graded CUSUM + m0 0.03 - B2+BD + m0 0.03 +5.50 [+2.29, +8.71]; p=0.00391 cost +0.46 [-0.11, +1.02]; p=0.0759
+two-stage realistic plant, adaptive 0.06 REB-S-R (augmented) + m0 0.03 - Fixed+BD 0.08 +1.50 [-0.79, +3.79]; p=0.375 cost +0.26 [-0.25, +0.76]; p=0.245
+two-stage realistic plant, adaptive 0.06 REB-S-R (augmented) + m0 0.03 - B2+BD + m0 0.03 +4.00 [+0.81, +7.19]; p=0.0312 cost -1.39 [-2.21, -0.57]; p=0.000586
+two-stage realistic plant, adaptive 0.06 Graded CUSUM + m0 0.03 - Fixed+BD 0.08 -1.50 [-5.60, +2.60]; p=0.449 cost -1.17 [-1.82, -0.52]; p=0.00365
+two-stage realistic plant, adaptive 0.06 Graded CUSUM + m0 0.03 - B2+BD + m0 0.03 +1.00 [-1.09, +3.09]; p=0.625 cost -2.81 [-3.61, -2.02]; p=5.72e-06
+two-stage Palo cross-check - oracle B2+BD -5.75 [-8.52, -2.98]; p=0.000122  - B1 -2.25 [-5.33, +0.83]; p=0.201
+two-stage Palo cross-check - oracle REB-S -5.50 [-8.01, -2.99]; p=0.000122  - B1 -2.00 [-5.26, +1.26]; p=0.305
+two-stage Palo cross-check - 100% B2+BD -7.00 [-9.67, -4.33]; p=6.1e-05
+two-stage Palo cross-check - 100% REB-S -7.00 [-9.67, -4.33]; p=6.1e-05
+rolling graded CUSUM 0.08 - latched 0.08 compl +0.50 [-1.34, +2.34]; p=1 cost +0.60 [+0.12, +1.08]; p=0.0172 unmet -0.02 [-0.06, +0.03]; p=0.75
+rolling graded CUSUM 0.08 - latched 0.12 compl +0.00 [-1.52, +1.52]; p=1 cost -1.57 [-2.08, -1.05]; p=1.91e-06 unmet +0.00 [-0.03, +0.03]; p=1
+rolling graded CUSUM 0.12 - latched 0.12 compl +0.50 [-0.55, +1.55]; p=1 cost +0.45 [-0.31, +1.22]; p=0.277 unmet -0.01 [-0.03, +0.01]; p=1
+rolling graded CUSUM 0.05 - latched 0.05 compl +0.00 [-2.15, +2.15]; p=1 cost +0.12 [-0.35, +0.58]; p=0.368 unmet +0.01 [-0.03, +0.06]; p=0.875
+rolling latched 0.08 - reset 0.08 +3.00 [+0.80, +5.20]; p=0.0312 cost +1.92 [+1.35, +2.49]; p=3.81e-06
+rolling fixed 0.08 - latched 0.08 +1.00 [-0.44, +2.44]; p=0.5 cost +6.18 [+5.75, +6.62]; p=1.91e-06
+rolling latched 0.12 - reset 0.08 +3.50 [+1.21, +5.79]; p=0.0156 cost +4.09 [+3.51, +4.66]; p=1.91e-06
+rolling fixed 0.08 - latched 0.12 +0.50 [-0.55, +1.55]; p=1 cost +4.02 [+3.34, +4.69]; p=3.81e-06
+rolling realistic plant, attack REB-S-R (augmented) + m0 - fixed 0.08 +0.50 [-0.55, +1.55]; p=1 cost -0.83 [-1.41, -0.25]; p=0.00831
+rolling realistic plant, attack Graded CUSUM + m0 - fixed 0.08 +0.00 [+0.00, +0.00]; p=nan cost -1.88 [-2.41, -1.35]; p=3.81e-06
+rolling realistic plant, no attack REB-S-R (augmented) + m0 - fixed 0.08 -0.50 [-1.55, +0.55]; p=1 cost -2.23 [-2.88, -1.57]; p=1.91e-06
+rolling realistic plant, no attack Graded CUSUM + m0 - fixed 0.08 -0.50 [-1.55, +0.55]; p=1 cost -2.96 [-3.41, -2.52]; p=1.91e-06
+rolling combined REB-S-R (augmented) + m0 - fixed 0.08 +2.50 [+0.42, +4.58]; p=0.0625 cost -0.17 [-0.50, +0.16]; p=0.277
+rolling combined Graded CUSUM + m0 - fixed 0.08 +0.50 [-2.33, +3.33]; p=1 cost -1.59 [-2.05, -1.13]; p=9.54e-06
+rolling realistic plant, ramp 0.06 REB-S-R (augmented) + m0 0.03 - Fixed+BD 0.08 +2.00 [-1.26, +5.26]; p=0.359 cost -0.14 [-0.71, +0.43]; p=0.546
+rolling realistic plant, ramp 0.06 REB-S-R (augmented) + m0 0.03 - B2+BD + m0 0.03 +2.50 [-0.07, +5.07]; p=0.125 cost -0.44 [-1.88, +1.00]; p=0.784
+rolling realistic plant, ramp 0.06 Graded CUSUM + m0 0.03 - Fixed+BD 0.08 +2.00 [-0.88, +4.88]; p=0.312 cost -0.82 [-1.33, -0.31]; p=0.00558
+rolling realistic plant, ramp 0.06 Graded CUSUM + m0 0.03 - B2+BD + m0 0.03 +2.50 [-0.07, +5.07]; p=0.125 cost -1.12 [-2.43, +0.19]; p=0.216
+rolling realistic plant, ramp 0.10 REB-S-R (augmented) + m0 0.03 - Fixed+BD 0.08 +22.00 [+16.40, +27.60]; p=3.81e-06 cost +0.03 [-0.57, +0.64]; p=0.841
+rolling realistic plant, ramp 0.10 REB-S-R (augmented) + m0 0.03 - B2+BD + m0 0.03 +24.00 [+17.67, +30.33]; p=3.81e-06 cost -1.38 [-2.86, +0.09]; p=0.0897
+rolling realistic plant, ramp 0.10 Graded CUSUM + m0 0.03 - Fixed+BD 0.08 +20.50 [+15.14, +25.86]; p=7.63e-06 cost -1.14 [-1.70, -0.58]; p=0.00102
+rolling realistic plant, ramp 0.10 Graded CUSUM + m0 0.03 - B2+BD + m0 0.03 +22.50 [+16.08, +28.92]; p=7.63e-06 cost -2.56 [-3.90, -1.21]; p=0.000586
+rolling realistic plant, adaptive 0.06 REB-S-R (augmented) + m0 0.03 - Fixed+BD 0.08 +5.50 [+1.95, +9.05]; p=0.00781 cost +11.87 [+9.97, +13.77]; p=1.91e-06
+rolling realistic plant, adaptive 0.06 REB-S-R (augmented) + m0 0.03 - B2+BD + m0 0.03 +3.00 [+0.33, +5.67]; p=0.0625 cost -0.64 [-2.46, +1.18]; p=0.784
+rolling realistic plant, adaptive 0.06 Graded CUSUM + m0 0.03 - Fixed+BD 0.08 +5.00 [+1.13, +8.87]; p=0.0273 cost +10.91 [+8.74, +13.09]; p=1.91e-06
+rolling realistic plant, adaptive 0.06 Graded CUSUM + m0 0.03 - B2+BD + m0 0.03 +2.50 [-0.49, +5.49]; p=0.188 cost -1.60 [-2.83, -0.37]; p=0.0266
+rolling Palo cross-check - oracle B2+BD -4.75 [-7.74, -1.76]; p=0.00452  - B1 -0.50 [-3.53, +2.53]; p=0.682
+rolling Palo cross-check - oracle REB-S -6.25 [-8.75, -3.75]; p=6.1e-05  - B1 -0.75 [-3.81, +2.31]; p=0.578
+rolling Palo cross-check - 100% B2+BD -7.00 [-9.67, -4.33]; p=6.1e-05
+rolling Palo cross-check - 100% REB-S -7.00 [-9.67, -4.33]; p=6.1e-05
+all logged runs 16470 solves 225880 fallback 23091 nonoptimal final 0 two-stage fallbacks 480 of which network/measured 476

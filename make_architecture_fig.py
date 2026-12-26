@@ -1,3 +1,5 @@
+import os
+ROOT = os.path.dirname(os.path.abspath(__file__))
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
@@ -63,5 +65,5 @@ ax.text(4.3, 4.55, "commands applied to physical assets\n(closes the control loo
 ax.text(5.0, 5.7, "REB-S closed-loop architecture", ha="center", fontsize=13, weight="bold", color=NAVY)
 
 plt.tight_layout()
-plt.savefig("/home/claude/reb_s_code/figures/architecture.png", dpi=220, bbox_inches="tight")
+plt.savefig(os.path.join(ROOT, "figures/architecture.png"), dpi=220, bbox_inches="tight")
 print("saved architecture diagram")

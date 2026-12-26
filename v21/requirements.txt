@@ -1,0 +1,9 @@
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+torch==2.13.0
+pulp==3.3.2
+rainflow
+pandapower

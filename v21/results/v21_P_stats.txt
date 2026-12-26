@@ -1,0 +1,32 @@
+== two-stage
+B1: real attack 32.5/49.5/u19.45/c-132.7  no attack 36.5/60.0/u6.47/c-132.3 | exact 82.5
+B2+BD: real attack 51.0/74.5/u4.46/c-130.3  no attack 45.0/66.5/u5.20/c-131.2 | exact 99.0
+REB-S: real attack 83.5/94.0/u0.92/c-122.1  no attack 86.5/95.5/u0.80/c-123.7 | exact 97.5
+ REB-S-B2+BD +32.5 [+25.2, +39.8]; p=3.81e-06 unmet -3.54 [-4.59, -2.48]; p=3.81e-06 cost +8.18 [+6.85, +9.51]; p=1.91e-06
+ no attack REB-S-B2+BD +41.5 [+32.1, +50.9]; p=3.81e-06 cost +7.51 [+5.91, +9.12]; p=1.91e-06
+  recalibrated deadband  attack    compl 52.0 tol1 72.5 unmet 4.35 cost -126.0 FA 11.2 rec 0.45
+  recalibrated deadband  no attack compl 47.5 tol1 72.0 unmet 4.33 cost -127.9 FA 12.5 rec 0.00
+  isotonic               attack    compl 60.0 tol1 80.0 unmet 3.14 cost -130.1 FA 28.6 rec 0.70
+  isotonic               no attack compl 55.5 tol1 80.5 unmet 3.04 cost -130.5 FA 32.4 rec 0.00
+  augmented detector     attack    compl 72.5 tol1 86.0 unmet 2.22 cost -123.7 FA 15.3 rec 0.64
+  augmented detector     no attack compl 68.0 tol1 83.5 unmet 2.51 cost -127.2 FA 12.9 rec 0.00
+  augmented + deadband   attack    compl 45.5 tol1 69.0 unmet 5.13 cost -128.7 FA 4.6 rec 0.38
+  augmented + deadband   no attack compl 40.5 tol1 65.5 unmet 5.60 cost -130.9 FA 4.0 rec 0.00
+  CUSUM recalibrated     attack    compl 38.5 tol1 60.5 unmet 6.33 cost -132.5 FA 0.0 rec 0.08
+  CUSUM recalibrated     no attack compl 36.5 tol1 60.0 unmet 6.47 cost -132.3 FA 0.4 rec 0.00
+== rolling
+B1: real attack 38.5/62.5/u18.75/c-131.5  no attack 45.0/77.5/u3.82/c-131.9 | exact 76.0
+B2+BD: real attack 57.5/81.0/u3.28/c-127.2  no attack 59.0/78.0/u3.29/c-128.6 | exact 93.5
+REB-S: real attack 91.5/96.5/u0.43/c-115.2  no attack 88.5/93.5/u0.82/c-119.6 | exact 99.5
+ REB-S-B2+BD +34.0 [+25.5, +42.5]; p=3.81e-06 unmet -2.85 [-3.92, -1.78]; p=3.81e-06 cost +12.05 [+8.97, +15.12]; p=1.91e-06
+ no attack REB-S-B2+BD +29.5 [+23.7, +35.3]; p=1.91e-06 cost +9.05 [+6.48, +11.61]; p=1.91e-06
+  recalibrated deadband  attack    compl 52.5 tol1 77.5 unmet 3.66 cost -120.8 FA 23.6 rec 0.68
+  recalibrated deadband  no attack compl 42.5 tol1 74.0 unmet 3.84 cost -124.5 FA 18.5 rec 0.00
+  isotonic               attack    compl 65.5 tol1 82.0 unmet 2.57 cost -127.1 FA 42.5 rec 0.84
+  isotonic               no attack compl 59.5 tol1 80.0 unmet 2.75 cost -127.7 FA 39.4 rec 0.00
+  augmented detector     attack    compl 89.5 tol1 94.5 unmet 0.80 cost -119.3 FA 20.1 rec 0.77
+  augmented detector     no attack compl 84.5 tol1 92.5 unmet 0.96 cost -123.3 FA 15.3 rec 0.00
+  augmented + deadband   attack    compl 49.0 tol1 71.0 unmet 4.43 cost -124.7 FA 9.6 rec 0.57
+  augmented + deadband   no attack compl 35.0 tol1 69.5 unmet 5.22 cost -128.1 FA 5.5 rec 0.00
+  CUSUM recalibrated     attack    compl 44.5 tol1 70.5 unmet 5.30 cost -130.6 FA 3.5 rec 0.27
+  CUSUM recalibrated     no attack compl 45.0 tol1 77.5 unmet 3.82 cost -131.1 FA 4.3 rec 0.00

@@ -1,3 +1,5 @@
+import os
+ROOT = os.path.dirname(os.path.abspath(__file__))
 import pandas as pd
 import numpy as np
 import matplotlib
@@ -8,7 +10,7 @@ NAVY = "#1F3864"
 GOLD = "#B08968"
 
 # --- coverage sweep figure ---
-df = pd.read_csv("/home/claude/reb_s_code/results/table3b_coverage_raw.csv")
+df = pd.read_csv(os.path.join(ROOT, "results/table3b_coverage_raw.csv"))
 fig, ax = plt.subplots(figsize=(6, 4.2))
 for method, label, marker, color in [("reactive", "Reactive (CUSUM) + MILP", "o", GOLD),
                                        ("rebs", "REB-S (proposed)", "s", NAVY)]:
@@ -20,11 +22,11 @@ ax.set_title("F1-score vs. attack coverage (\u03B4_max = 0.06 fixed)")
 ax.grid(alpha=0.3)
 ax.legend(fontsize=9)
 plt.tight_layout()
-plt.savefig("/home/claude/reb_s_code/figures/coverage_sensitivity.png", dpi=200, bbox_inches="tight")
+plt.savefig(os.path.join(ROOT, "figures/coverage_sensitivity.png"), dpi=200, bbox_inches="tight")
 print("saved coverage sensitivity figure")
 
 # --- ablation bar chart ---
-df_ab = pd.read_csv("/home/claude/reb_s_code/results/ablation_summary.csv").set_index("method")
+df_ab = pd.read_csv(os.path.join(ROOT, "results/ablation_summary.csv")).set_index("method")
 order = ["Full REB-S", "No state reconstruction", "No robust departure", "No risk margin/derate", "Detector only (all off)"]
 df_ab = df_ab.reindex(order)
 
@@ -45,5 +47,5 @@ axes[1].set_ylabel("Constraint violations (/10 EVs)")
 axes[1].set_title("(b) Violations by ablated component")
 
 plt.tight_layout()
-plt.savefig("/home/claude/reb_s_code/figures/ablation_bars.png", dpi=200, bbox_inches="tight")
+plt.savefig(os.path.join(ROOT, "figures/ablation_bars.png"), dpi=200, bbox_inches="tight")
 print("saved ablation bar chart")

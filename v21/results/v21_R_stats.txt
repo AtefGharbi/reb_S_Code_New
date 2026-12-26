@@ -1,0 +1,56 @@
+Table10 rolling: B1-nom -24.0 [-28.4, -19.6]; p=1.91e-06
+rolling vs two-stage B1 -6.5 [-11.6, -1.4]; p=0.022 B2 -4.0 [-7.2, -0.8]; p=0.0352 B2+BD -5.5 [-9.1, -1.9]; p=0.00977 REB-S +2.0 [-0.9, +4.9]; p=0.312
+REB-S-B2+BD compl +6.0 [+3.2, +8.8]; p=0.000977 W 0.0 tost {'p_lower': np.float64(5.557089757721636e-08), 'p_upper': np.float64(0.7680565517769922), 'p_tost': np.float64(0.7680565517769922), 'ci90': (np.float64(3.6869181014805), np.float64(8.3130818985195))}
+REB-S-B2+BD cost +4.86 [+3.82, +5.90]; p=3.81e-06 EFC -0.033 [-0.047, -0.019]; p=6.29e-05
+
+Table11
+rolling                REB-S  99.5±2.2 B2+BD  93.5±6.7 | R-B +6.0 [+3.2, +8.8]; p=0.000977 | R-B1 +23.5 [+19.1, +27.9]; p=1.91e-06 | B-B1 +17.5 [+12.7, +22.3]; p=3.81e-06 | tol1 R 99.5 B 99.5 | unmet R 0.14 B 0.31
+rolling, both eps 1    REB-S  96.0±6.0 B2+BD  91.0±9.7 | R-B +5.0 [+1.4, +8.6]; p=0.0176 | R-B1 +20.0 [+16.0, +24.0]; p=1.91e-06 | B-B1 +15.0 [+10.1, +19.9]; p=1.53e-05 | tol1 R 97.0 B 96.5 | unmet R 0.62 B 1.34
+rolling, both eps 2    REB-S  95.0±6.9 B2+BD  90.0±7.9 | R-B +5.0 [+1.8, +8.2]; p=0.0107 | R-B1 +19.0 [+14.5, +23.5]; p=3.81e-06 | B-B1 +14.0 [+8.9, +19.1]; p=3.05e-05 | tol1 R 95.5 B 95.0 | unmet R 1.03 B 2.35
+rolling, both eps 4    REB-S  94.0±6.8 B2+BD  89.5±8.3 | R-B +4.5 [+1.7, +7.3]; p=0.00781 | R-B1 +18.0 [+13.3, +22.7]; p=3.81e-06 | B-B1 +13.5 [+8.9, +18.1]; p=1.53e-05 | tol1 R 94.5 B 93.5 | unmet R 1.71 B 4.45
+rolling, late eps 1    REB-S  89.0±7.2 B2+BD  82.0±6.2 | R-B +7.0 [+3.2, +10.8]; p=0.00269 | R-B1 +13.0 [+8.7, +17.3]; p=6.1e-05 | B-B1 +6.0 [+2.5, +9.5]; p=0.00391 | tol1 R 91.5 B 84.5 | unmet R 2.50 B 5.81
+rolling, late eps 2    REB-S  86.5±8.1 B2+BD  82.5±6.4 | R-B +4.0 [-0.1, +8.1]; p=0.0859 | R-B1 +10.5 [+5.8, +15.2]; p=0.000488 | B-B1 +6.5 [+2.7, +10.3]; p=0.00391 | tol1 R 89.0 B 85.0 | unmet R 4.08 B 6.95
+rolling, late eps 4    REB-S  85.0±8.3 B2+BD  80.5±6.9 | R-B +4.5 [+0.9, +8.1]; p=0.0312 | R-B1 +9.0 [+4.5, +13.5]; p=0.000977 | B-B1 +4.5 [+1.3, +7.7]; p=0.0156 | tol1 R 86.5 B 82.5 | unmet R 6.15 B 9.80
+rolling, early eps 1   REB-S  98.5±3.7 B2+BD  94.0±6.8 | R-B +4.5 [+2.1, +6.9]; p=0.00391 | R-B1 +22.5 [+18.2, +26.8]; p=1.91e-06 | B-B1 +18.0 [+12.8, +23.2]; p=7.63e-06 | tol1 R 98.5 B 99.5 | unmet R 0.35 B 0.30
+rolling, early eps 2   REB-S  97.5±5.5 B2+BD  92.5±7.2 | R-B +5.0 [+2.2, +7.8]; p=0.00391 | R-B1 +21.5 [+17.4, +25.6]; p=1.91e-06 | B-B1 +16.5 [+12.1, +20.9]; p=7.63e-06 | tol1 R 98.5 B 99.5 | unmet R 0.39 B 0.39
+rolling, early eps 4   REB-S  97.5±5.5 B2+BD  92.0±7.7 | R-B +5.5 [+1.9, +9.1]; p=0.00977 | R-B1 +21.5 [+17.1, +25.9]; p=1.91e-06 | B-B1 +16.0 [+12.2, +19.8]; p=3.81e-06 | tol1 R 98.5 B 99.5 | unmet R 0.35 B 0.39
+
+Table12
+rolling                                 99.5± 2.2 tol1  99.5 unmet  0.14 cost  -124.61 EFC 1.720 
+rolling, eq13 off                       97.5± 5.5 tol1  99.0 unmet  0.24 cost  -124.96 EFC 1.717 vs full -2.0 [-3.9, -0.1]; p=0.125; dcost -0.36 [-1.12, +0.41]; p=0.261; vs B2+BD +4.0 [+1.2, +6.8]; p=0.0215
+rolling, eq14 off                       84.5± 8.3 tol1  85.5 unmet 10.12 cost  -124.44 EFC 1.718 vs full -15.0 [-18.6, -11.4]; p=3.81e-06; dcost +0.17 [-0.30, +0.63]; p=1; vs B2+BD -9.0 [-13.8, -4.2]; p=0.00226
+rolling, eq11 off                       35.5±13.6 tol1  95.0 unmet  1.42 cost  -131.43 EFC 1.762 vs full -64.0 [-70.5, -57.5]; p=1.91e-06; dcost -6.82 [-7.82, -5.82]; p=1.91e-06; vs B2+BD -58.0 [-64.0, -52.0]; p=1.91e-06
+rolling, eq11+eq13 off                  87.0± 9.8 tol1  89.5 unmet  2.64 cost  -131.68 EFC 1.763 vs full -12.5 [-17.0, -8.0]; p=6.1e-05; dcost -7.07 [-8.20, -5.93]; p=1.91e-06; vs B2+BD -6.5 [-10.9, -2.1]; p=0.00391
+rolling, EV margin off                  38.0±13.6 tol1  93.5 unmet  1.46 cost  -127.01 EFC 1.719 vs full -61.5 [-68.0, -55.0]; p=1.91e-06; dcost -2.40 [-2.74, -2.06]; p=1.91e-06; vs B2+BD -55.5 [-61.3, -49.7]; p=1.91e-06
+rolling, EV margin off, eq13 off        86.5± 9.3 tol1  90.5 unmet  2.59 cost  -127.46 EFC 1.717 vs full -13.0 [-17.3, -8.7]; p=3.05e-05; dcost -2.86 [-3.65, -2.06]; p=9.54e-06; vs B2+BD -7.0 [-11.0, -3.0]; p=0.00195
+rolling, BESS derating off              99.0± 3.1 tol1  99.5 unmet  0.17 cost  -129.08 EFC 1.761 vs full -0.5 [-1.5, +0.5]; p=1; dcost -4.48 [-5.39, -3.56]; p=1.91e-06; vs B2+BD +5.5 [+2.3, +8.7]; p=0.00586
+rolling, BESS derating off, eq13 off    98.5± 3.7 tol1  99.0 unmet  0.24 cost  -129.34 EFC 1.763 vs full -1.0 [-2.4, +0.4]; p=0.5; dcost -4.74 [-5.79, -3.69]; p=1.91e-06; vs B2+BD +5.0 [+2.2, +7.8]; p=0.00635
+rolling, no attack                     100.0± 0.0 tol1 100.0 unmet  0.00 cost  -130.56 EFC 1.749 vs full +0.5 [-0.5, +1.5]; p=1; dcost -5.95 [-6.94, -4.96]; p=1.91e-06; vs B2+BD +6.5 [+3.4, +9.6]; p=0.000977
+rolling, eq11 off, no attack            32.0±14.7 tol1 100.0 unmet  0.20 cost  -131.57 EFC 1.761 vs full -67.5 [-74.3, -60.7]; p=1.91e-06; dcost -6.96 [-7.97, -5.94]; p=1.91e-06; vs B2+BD -61.5 [-69.0, -54.0]; p=1.91e-06
+rolling, eq11+eq13 off, no attack      100.0± 0.0 tol1 100.0 unmet  0.00 cost  -131.76 EFC 1.759 vs full +0.5 [-0.5, +1.5]; p=1; dcost -7.16 [-8.19, -6.12]; p=1.91e-06; vs B2+BD +6.5 [+3.4, +9.6]; p=0.000977
+
+Table13 rolling
+rolling, cdeg 0.025 {'B1': np.float64(76.0), 'B2+BD': np.float64(92.0), 'REB-S': np.float64(99.0)} EFC 1.494 1.483 prem +4.90 [+3.91, +5.88]; p=1.91e-06 R-B +7.0 [+3.2, +10.8]; p=0.00195
+rolling, cdeg 0.05 {'B1': np.float64(76.5), 'B2+BD': np.float64(92.5), 'REB-S': np.float64(99.0)} EFC 1.465 1.368 prem +5.75 [+4.78, +6.72]; p=1.91e-06 R-B +6.5 [+3.0, +10.0]; p=0.00195
+rolling, cdeg 0.1 {'B1': np.float64(75.0), 'B2+BD': np.float64(95.0), 'REB-S': np.float64(99.0)} EFC 0.19 0.191 prem +1.60 [+1.14, +2.07]; p=9.54e-06 R-B +4.0 [+0.8, +7.2]; p=0.0352
+rolling, cdeg 0.15 {'B1': np.float64(75.0), 'B2+BD': np.float64(94.5), 'REB-S': np.float64(99.0)} EFC 0.19 0.191 prem +1.65 [+1.24, +2.06]; p=1.91e-06 R-B +4.5 [+2.1, +6.9]; p=0.00391
+rolling, cev 0.05 {'B1': np.float64(78.0), 'B2+BD': np.float64(95.5), 'REB-S': np.float64(100.0)} V2G kWh {'B1': np.float64(249.8), 'B2+BD': np.float64(250.6), 'REB-S': np.float64(249.5)} prem incl wear +5.00 [+3.84, +6.15]; p=3.81e-06 R-B +4.5 [+1.7, +7.3]; p=0.00781
+rolling, cev 0.1 {'B1': np.float64(77.5), 'B2+BD': np.float64(95.5), 'REB-S': np.float64(99.5)} V2G kWh {'B1': np.float64(201.4), 'B2+BD': np.float64(202.2), 'REB-S': np.float64(202.0)} prem incl wear +4.78 [+3.60, +5.95]; p=3.81e-06 R-B +4.0 [+0.8, +7.2]; p=0.0352
+
+LSTM / mismatch rolling
+LSTM rolling 99.5 vs T +0.0 [-1.5, +1.5]; p=1 cost +0.71 [-0.14, +1.56]; p=0.0484
+rolling, mismatch B2 80.5 82.0 -125.83 FA 33.7 rec 0.712
+rolling, mismatch B2+BD 95.5 100.0 -126.13 FA 34.1 rec 0.709
+rolling, mismatch REB-S 100.0 100.0 -121.7 FA 26.8 rec 0.718
+rolling, mismatch + noise B2 80.5 82.0 -125.83 FA 33.7 rec 0.712
+rolling, mismatch + noise B2+BD 95.5 100.0 -126.13 FA 34.1 rec 0.709
+rolling, mismatch + noise REB-S 100.0 100.0 -117.77 FA 40.6 rec 0.807
+rolling, mismatch, LSTM REB-S 98.5 99.0 -118.92 FA 36.3 rec 0.841
+rolling, disconnect B1 76.0 77.5 -134.75 FA 0.0 rec 0.0
+rolling, disconnect B2+BD 93.5 99.5 -129.47 FA 1.0 rec 0.685
+rolling, disconnect REB-S 99.5 99.5 -124.61 FA 6.4 rec 0.675
+mismatch rolling R-B +4.5 [+1.3, +7.7]; p=0.0156 cost +4.43 [+3.37, +5.49]; p=3.81e-06 R vs exact +2.91 [+1.67, +4.14]; p=0.000134
+mm+noise R vs exact cost +6.83 [+4.97, +8.70]; p=3.81e-06 R-B cost +8.36 [+6.60, +10.12]; p=1.91e-06
+
+nonoptimal first solves rolling: {'Nominal': '1/480', 'B1': '28/480', 'B2': '35/480', 'B2+BD': '30/480', 'REB-S': '44/480'} two-stage: {'B1': '0/40', 'B2+BD': '0/40', 'REB-S': '0/40'} final nonopt any: 0
+total solves 40320 nonopt 3209 final non-opt 0
