@@ -15,6 +15,7 @@ make_attack: same asset selection, window placement and departure draws as attac
     reset  "abrupt" (eq. (9a): bias returns to 0 at the end of the window) or "ramp" (bias decays to 0
            at the rate limit after the window; ground truth stays True while it is non-zero)
     dur    None (40 steps) or (lo, hi) uniform integer window length
+    onset  None (uniform over the horizon, eq. (9a)) or (lo, hi): uniform integer onset step in this range
     tau    "uniform" (eq. (10)) or "late" (tau = +tau_max, damage-directed)
     target "both", "soc" (no departure injection) or "dep" (departure injection only)
 
@@ -27,9 +28,14 @@ Adaptive: detector-aware, damage-directed attacker (white-box, causal). On attac
                  detector score of the window ending at t; with the hybrid detector it also respects the
                  CUSUM cap at checkpoints.
   Departure injection is damage-directed (tau = +tau_max).
+
+MarginAware: the same attacker without the stealth constraint and with the residual model that the coordinator
+  really uses. At every checkpoint it picks the reachable bias level b that maximises
+  b - gamma*Buffer*score(b), where score is the policy's own score (CUSUM ratio, detector score, or their maximum).
 """
 import numpy as np
 from detector import WINDOW, risk_scores
+from network import ETA_CH, ETA_DIS, DT_HOURS
 
 
 def _shape(kind, n, mask, dmax, dd, sgn, rng):
@@ -114,6 +120,8 @@ def make_attack(evs, bess, n_steps, A, X, rng, arng):
         L = A["duration"] if X.get("dur") is None else int(arng.integers(X["dur"][0], X["dur"][1] + 1))
         start = int(rng.integers(0, max(1, n_steps - A["duration"])))
         start = min(start, n_steps - 1)
+        if X.get("onset") is not None:
+            start = int(arng.integers(X["onset"][0], X["onset"][1] + 1))
         if target != "dep":
             ev_bias[i], ev_gt[i] = one(start, L)
         if tau_max > 0 and target != "soc":
@@ -124,6 +132,8 @@ def make_attack(evs, bess, n_steps, A, X, rng, arng):
     for b in b_ids:
         L = A["duration"] if X.get("dur") is None else int(arng.integers(X["dur"][0], X["dur"][1] + 1))
         start = int(rng.integers(0, max(1, n_steps - A["duration"])))
+        if X.get("onset") is not None:
+            start = int(arng.integers(X["onset"][0], X["onset"][1] + 1))
         if target != "dep":
             bess_bias[b], b_gt[b] = one(start, L)
     return dict(ev_bias=ev_bias, bess_bias=bess_bias, ev_attacked_gt=ev_gt, bess_attacked_gt=b_gt, tau=tau)
@@ -211,4 +221,76 @@ class Adaptive:
                     r = self._risk_batch(hist, row, pch, pdis, t + 1, asset["p_max_kw"], cand)
                     obj = cand - self.w * r
                     row[t] = float(cand[int(np.argmax(obj))])
+        self.last = c
+
+
+class MarginAware(Adaptive):
+    """Damage-maximising attacker that knows the response rule and does not try to stay below the alarm level."""
+
+    def _features(self, hist, row, pch, pdis, c, asset):
+        nominal = self.C["PLANT"]           # realistic plant: residual from commanded power and nominal parameters
+        X = np.zeros((WINDOW, 5), dtype=np.float32)
+        for k, t in enumerate(range(c - WINDOW, c)):
+            tt = max(t, 0)
+            if tt in hist:
+                res = 0.0
+                rep = hist[tt] + row[tt]
+                if tt - 1 in hist:
+                    prev = hist[tt - 1] + row[tt - 1]
+                    if nominal:
+                        inc = (ETA_CH * pch.get(tt - 1, 0.0) - pdis.get(tt - 1, 0.0) / ETA_DIS) * DT_HOURS / asset["cap_kwh"]
+                        res = rep - min(max(prev + inc, asset["soc_min"]), asset["soc_max"])
+                    else:
+                        res = rep - prev - (hist[tt] - hist[tt - 1])
+                X[k] = [rep, res * 10.0, res * res * 100.0, pch.get(tt, 0.0) / asset["p_max_kw"], pdis.get(tt, 0.0) / asset["p_max_kw"]]
+            elif k > 0:
+                X[k] = X[k - 1]
+        return X
+
+    def advance(self, c, true_ev, true_b, committed, phys, cusum):
+        hybrid = self.method == "rebs" and self.C["detector"] == "hybrid"
+        uses_cusum = self.method == "reactive" or hybrid
+        buf = self.C["reactive_margin"] if self.method == "reactive" else self.w
+        for kind, ids in (("ev", self.ev_ids), ("b", self.b_ids)):
+            for a in ids:
+                ev = kind == "ev"
+                row = self.atk["ev_bias"][a] if ev else self.atk["bess_bias"][a]
+                hist = true_ev[a] if ev else true_b[a]
+                asset = self.evs[a] if ev else self.bess[a]
+                pch = {t: v for (k_, t), v in committed["Pch_ev" if ev else "Pch_b"].items() if k_ == a}
+                pdis = {t: v for (k_, t), v in committed["Pdis_ev" if ev else "Pdis_b"].items() if k_ == a}
+                row[self.last + 1:c + 1] = 0.0
+                steps = [t for t in range(self.last + 1, c + 1) if t in hist]
+                if not steps:
+                    continue
+                prev = row[steps[0] - 1] if steps[0] > 0 else 0.0
+                lo, hi = max(0.0, prev - len(steps) * self.dd), min(self.dmax, prev + len(steps) * self.dd)
+                g = drift = 0.0
+                if uses_cusum:
+                    key = a if ev else ("b", a)
+                    g = cusum[key].g_pos.get(key, 0.0)
+                    if self.C["PLANT"] and c in hist:      # the attacker also knows the model error seen by CUSUM
+                        s = asset["soc_arrival"] if ev else asset["soc_init"]
+                        for t in range(asset["arrival"] if ev else 0, c):
+                            s += (ETA_CH * pch.get(t, 0.0) - pdis.get(t, 0.0) / ETA_DIS) * DT_HOURS / asset["cap_kwh"]
+                            s = min(max(s, asset["soc_min"]), asset["soc_max"])
+                        drift = hist[c] - s
+                cand = np.linspace(lo, hi, 13)
+                paths = []
+                for b in cand:
+                    cur, path = prev, []
+                    for _ in steps:
+                        cur += np.clip(b - cur, -self.dd, self.dd)
+                        path.append(cur)
+                    paths.append(path)
+                score = np.zeros(len(cand))
+                if self.method == "rebs" and self.model is not None:
+                    F = []
+                    for path in paths:
+                        row[steps] = path
+                        F.append(self._features(hist, row, pch, pdis, c, asset))
+                    score = np.asarray(risk_scores(self.model, np.stack(F)), dtype=float)
+                if uses_cusum:
+                    score = np.maximum(score, np.clip((g + cand + drift - self.k) / self.h, 0, 1))
+                row[steps] = paths[int(np.argmax(cand - buf * score))]
         self.last = c
