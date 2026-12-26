@@ -1,10 +1,12 @@
+import os
+ROOT = os.path.dirname(os.path.abspath(__file__))
 import numpy as np
 import pandas as pd
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 
-df = pd.read_csv("/home/claude/reb_s_code/results/table2_summary.csv").set_index("method")
+df = pd.read_csv(os.path.join(ROOT, "results/table2_summary.csv")).set_index("method")
 methods = ["nominal", "unaware", "reactive", "rebs"]
 labels_disp = {"nominal": "Nominal", "unaware": "Unaware", "reactive": "Reactive\n(CUSUM)", "rebs": "REB-S"}
 colors = {"nominal": "#8DA0C4", "unaware": "#B5482A", "reactive": "#B08968", "rebs": "#1F3864"}
@@ -29,5 +31,5 @@ for ax, (mcol, scol, title) in zip(axes, panels):
 
 fig.suptitle("Table 3 metrics as mean \u00B1 1 s.d. across 20 seeds (moderate attack)", fontsize=11, y=1.04)
 plt.tight_layout()
-plt.savefig("/home/claude/reb_s_code/figures/grouped_bar_ci.png", dpi=200, bbox_inches="tight")
+plt.savefig(os.path.join(ROOT, "figures/grouped_bar_ci.png"), dpi=200, bbox_inches="tight")
 print("saved grouped bar chart with error bars")

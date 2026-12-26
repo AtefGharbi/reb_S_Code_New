@@ -1,0 +1,31 @@
+noderate vs B2+BD cost +0.38 [-0.52, +1.28]; p=0.349 misses/run 0.1 0.65 0.05
+noderate,eq13off vs B2+BD cost +0.12 [-0.50, +0.75]; p=0.349
+rolling, B2+BD margin 0.03 derate 0.3     88.5± 8.1 tol1  94.5 unmet 0.96 cost  -130.23 EFC 1.751 misses 1.15 | REB-S - this +11.0 [+7.3, +14.7]; p=6.1e-05
+two-stage, B2+BD margin 0.03 derate 0.3   98.0± 5.2 tol1  99.0 unmet 0.15 cost  -132.89 EFC 1.999 misses 0.20 | REB-S - this -0.5 [-2.3, +1.3]; p=1
+rolling, B2+BD margin 0.03 derate 0.6     88.0± 8.9 tol1  94.0 unmet 0.98 cost  -127.69 EFC 1.736 misses 1.20 | REB-S - this +11.5 [+7.4, +15.6]; p=6.1e-05
+two-stage, B2+BD margin 0.03 derate 0.6   98.0± 5.2 tol1  99.0 unmet 0.15 cost  -131.21 EFC 1.979 misses 0.20 | REB-S - this -0.5 [-2.3, +1.3]; p=1
+rolling, B2+BD margin 0.05 derate 0.3     93.5± 6.7 tol1  99.5 unmet 0.31 cost  -129.47 EFC 1.753 misses 0.65 | REB-S - this +6.0 [+3.2, +8.8]; p=0.000977
+two-stage, B2+BD margin 0.05 derate 0.3   99.0± 3.1 tol1  99.5 unmet 0.09 cost  -132.48 EFC 1.999 misses 0.10 | REB-S - this -1.5 [-3.2, +0.2]; p=0.25
+rolling, B2+BD margin 0.05 derate 0.6     94.0± 6.8 tol1 100.0 unmet 0.26 cost  -127.16 EFC 1.738 misses 0.60 | REB-S - this +5.5 [+2.7, +8.3]; p=0.00195
+two-stage, B2+BD margin 0.05 derate 0.6   99.0± 3.1 tol1  99.5 unmet 0.09 cost  -130.80 EFC 1.979 misses 0.10 | REB-S - this -1.5 [-3.2, +0.2]; p=0.25
+rolling, B2+BD margin 0.08 derate 0.3     95.0± 6.1 tol1  99.5 unmet 0.22 cost  -129.06 EFC 1.753 misses 0.50 | REB-S - this +4.5 [+1.3, +7.7]; p=0.0195
+two-stage, B2+BD margin 0.08 derate 0.3   99.0± 3.1 tol1  99.5 unmet 0.09 cost  -131.86 EFC 1.999 misses 0.10 | REB-S - this -1.5 [-3.2, +0.2]; p=0.25
+rolling, B2+BD margin 0.08 derate 0.6     95.5± 6.0 tol1  99.0 unmet 0.20 cost  -126.80 EFC 1.737 misses 0.45 | REB-S - this +4.0 [+0.8, +7.2]; p=0.0352
+two-stage, B2+BD margin 0.08 derate 0.6   99.0± 3.1 tol1  99.5 unmet 0.09 cost  -130.19 EFC 1.979 misses 0.10 | REB-S - this -1.5 [-3.2, +0.2]; p=0.25
+rolling, B2+BD margin 0.12 derate 0.3     97.0± 4.7 tol1  99.5 unmet 0.13 cost  -128.45 EFC 1.751 misses 0.30 | REB-S - this +2.5 [-0.1, +5.1]; p=0.125
+two-stage, B2+BD margin 0.12 derate 0.3   99.0± 3.1 tol1  99.5 unmet 0.09 cost  -131.04 EFC 1.999 misses 0.10 | REB-S - this -1.5 [-3.2, +0.2]; p=0.25
+rolling, B2+BD margin 0.12 derate 0.6     97.0± 4.7 tol1  99.5 unmet 0.12 cost  -126.34 EFC 1.737 misses 0.30 | REB-S - this +2.5 [-0.1, +5.1]; p=0.125
+two-stage, B2+BD margin 0.12 derate 0.6   99.0± 3.1 tol1  99.5 unmet 0.09 cost  -129.36 EFC 1.979 misses 0.10 | REB-S - this -1.5 [-3.2, +0.2]; p=0.25
+V2G kWh rolling no wear: {'B1': np.float64(291.9), 'B2+BD': np.float64(292.0), 'REB-S': np.float64(291.8)}
+0.05 {'B1': np.float64(14.5), 'B2+BD': np.float64(14.2), 'REB-S': np.float64(14.5)}
+0.1 {'B1': np.float64(31.0), 'B2+BD': np.float64(30.8), 'REB-S': np.float64(30.8)}
+two-stage terminal B1 85.0 -109.74 final SoC 0.5 base final 0.1 dcost vs base +24.30 [+21.91, +26.68]; p=1.91e-06 EFC 2.231 2.019
+two-stage terminal B2+BD 99.0 -108.19 final SoC 0.5 base final 0.1 dcost vs base +24.29 [+21.91, +26.67]; p=1.91e-06 EFC 2.211 1.999
+two-stage terminal REB-S 97.5 -103.47 final SoC 0.5 base final 0.1 dcost vs base +24.27 [+21.91, +26.64]; p=1.91e-06 EFC 2.154 1.944
+two-stage terminal REB-S-B2+BD cost +4.72 [+3.78, +5.66]; p=1.91e-06 compl -1.5 [-3.2, +0.2]; p=0.25 REB-S-B1 +12.5 [+8.0, +17.0]; p=3.05e-05
+two-stage drained kWh base 121.0
+rolling terminal B1 80.5 -107.85 final SoC 0.5 base final 0.1 dcost vs base +23.99 [+21.31, +26.67]; p=1.91e-06 EFC 2.237 1.765
+rolling terminal B2+BD 93.0 -105.78 final SoC 0.5 base final 0.1 dcost vs base +23.68 [+21.11, +26.25]; p=1.91e-06 EFC 2.215 1.753
+rolling terminal REB-S 99.0 -101.17 final SoC 0.5 base final 0.101 dcost vs base +23.44 [+21.29, +25.58]; p=1.91e-06 EFC 2.143 1.72
+rolling terminal REB-S-B2+BD cost +4.61 [+3.46, +5.76]; p=3.81e-06 compl +6.0 [+2.2, +9.8]; p=0.00879 REB-S-B1 +18.5 [+14.1, +22.9]; p=3.81e-06
+rolling drained kWh base 121.0

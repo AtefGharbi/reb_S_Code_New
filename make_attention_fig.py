@@ -4,6 +4,8 @@ weight matrix (averaged over heads) for one benign and one attacked
 evaluation window, and visualize which time steps the model attends to
 when flagging an attack.
 """
+import os
+ROOT = os.path.dirname(os.path.abspath(__file__))
 import numpy as np
 import torch
 import matplotlib
@@ -56,7 +58,7 @@ for ax, A, title, score in [
 axes[0].set_ylabel("Query step")
 fig.colorbar(im, ax=axes, fraction=0.035, pad=0.02, label="Attention weight")
 
-plt.savefig("/home/claude/reb_s_code/figures/attention_heatmap.png", dpi=200, bbox_inches="tight")
+plt.savefig(os.path.join(ROOT, "figures/attention_heatmap.png"), dpi=200, bbox_inches="tight")
 print("saved attention heatmap; benign score", scores[i_benign], "attack score", scores[i_attack])
 
 # also save a compact "attention received per step" bar comparison (mean over queries)
@@ -73,5 +75,5 @@ ax.set_xlabel("Time step within the 6-hour window")
 ax.set_title("Which time steps drive the detector's decision")
 ax.legend(fontsize=9)
 plt.tight_layout()
-plt.savefig("/home/claude/reb_s_code/figures/attention_bars.png", dpi=200, bbox_inches="tight")
+plt.savefig(os.path.join(ROOT, "figures/attention_bars.png"), dpi=200, bbox_inches="tight")
 print("saved attention bar comparison")

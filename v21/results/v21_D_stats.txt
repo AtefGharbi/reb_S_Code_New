@@ -1,0 +1,41 @@
+rolling, flat 0.10           B1     compl  75.0 tol1  76.5 cost   -51.31 EFC 0.190 RF bess kp1.5 3.66 kp2 2.32 RF ev kp1.5 23.28 | cost+RF1.5 -59.14
+rolling, flat 0.10           B2+BD  compl  95.0 tol1 100.0 cost   -50.23 EFC 0.190 RF bess kp1.5 3.66 kp2 2.32 RF ev kp1.5 24.53 | cost+RF1.5 -58.06
+rolling, flat 0.10           REB-S  compl  99.0 tol1  99.5 cost   -48.63 EFC 0.191 RF bess kp1.5 3.66 kp2 2.31 RF ev kp1.5 25.00 | cost+RF1.5 -56.51
+   REB-S-B2+BD compl +4.0 [+0.8, +7.2]; p=0.0352 cost +1.60 [+1.14, +2.07]; p=9.54e-06 RF bess -0.01 [-0.02, +0.00]; p=0.125 EFC +0.001 [+0.000, +0.001]; p=0.00486
+rolling, segment kp 1.5      B1     compl  87.0 tol1  91.0 cost  -130.78 EFC 1.496 RF bess kp1.5 38.21 kp2 34.07 RF ev kp1.5 24.24 | cost+RF1.5 -92.81
+rolling, segment kp 1.5      B2+BD  compl  96.5 tol1 100.0 cost  -128.82 EFC 1.494 RF bess kp1.5 38.16 kp2 34.00 RF ev kp1.5 24.68 | cost+RF1.5 -90.90
+rolling, segment kp 1.5      REB-S  compl  99.0 tol1 100.0 cost  -120.76 EFC 1.403 RF bess kp1.5 35.07 kp2 30.48 RF ev kp1.5 25.15 | cost+RF1.5 -85.91
+   REB-S-B2+BD compl +2.5 [-0.5, +5.5]; p=0.18 cost +8.06 [+6.57, +9.55]; p=1.91e-06 RF bess -3.09 [-3.83, -2.36]; p=3.81e-06 EFC -0.091 [-0.114, -0.067]; p=3.81e-06
+rolling, segment kp 2.0      B1     compl  88.0 tol1  91.0 cost  -127.30 EFC 1.438 RF bess kp1.5 35.99 kp2 31.39 RF ev kp1.5 24.22 | cost+RF1.5 -91.55
+rolling, segment kp 2.0      B2+BD  compl  96.5 tol1 100.0 cost  -124.95 EFC 1.427 RF bess kp1.5 35.55 kp2 30.88 RF ev kp1.5 24.67 | cost+RF1.5 -89.62
+rolling, segment kp 2.0      REB-S  compl  99.0 tol1 100.0 cost  -118.07 EFC 1.365 RF bess kp1.5 33.40 kp2 28.45 RF ev kp1.5 25.15 | cost+RF1.5 -84.89
+   REB-S-B2+BD compl +2.5 [-0.5, +5.5]; p=0.18 cost +6.88 [+5.32, +8.43]; p=3.81e-06 RF bess -2.15 [-2.87, -1.43]; p=2.67e-05 EFC -0.062 [-0.083, -0.041]; p=3.62e-05
+two-stage, flat 0.10         B1     compl  81.5 tol1  82.5 cost   -50.87 EFC 0.190 RF bess kp1.5 3.59 kp2 2.26 RF ev kp1.5 23.60 | cost+RF1.5 -58.72
+two-stage, flat 0.10         B2+BD  compl  99.0 tol1  99.5 cost   -49.87 EFC 0.190 RF bess kp1.5 3.59 kp2 2.26 RF ev kp1.5 24.58 | cost+RF1.5 -57.72
+two-stage, flat 0.10         REB-S  compl  97.5 tol1  99.0 cost   -48.59 EFC 0.190 RF bess kp1.5 3.63 kp2 2.29 RF ev kp1.5 25.00 | cost+RF1.5 -56.45
+   REB-S-B2+BD compl -1.5 [-3.2, +0.2]; p=0.25 cost +1.27 [+0.49, +2.06]; p=0.00271 RF bess +0.04 [-0.02, +0.10]; p=0.679 EFC +0.000 [-0.003, +0.004]; p=0.956
+two-stage, segment kp 1.5    B1     compl  95.5 tol1  96.5 cost  -133.41 EFC 1.494 RF bess kp1.5 38.43 kp2 34.33 RF ev kp1.5 24.29 | cost+RF1.5 -95.22
+two-stage, segment kp 1.5    B2+BD  compl  99.0 tol1  99.5 cost  -131.86 EFC 1.494 RF bess kp1.5 38.43 kp2 34.33 RF ev kp1.5 24.60 | cost+RF1.5 -93.68
+two-stage, segment kp 1.5    REB-S  compl  97.5 tol1  99.0 cost  -124.90 EFC 1.416 RF bess kp1.5 35.66 kp2 31.15 RF ev kp1.5 25.04 | cost+RF1.5 -89.46
+   REB-S-B2+BD compl -1.5 [-3.2, +0.2]; p=0.25 cost +6.97 [+5.43, +8.51]; p=1.91e-06 RF bess -2.76 [-3.66, -1.87]; p=3.05e-05 EFC -0.077 [-0.101, -0.054]; p=3.05e-05
+two-stage, segment kp 2.0    B1     compl  95.5 tol1  96.5 cost  -127.21 EFC 1.371 RF bess kp1.5 33.73 kp2 28.76 RF ev kp1.5 24.28 | cost+RF1.5 -93.71
+two-stage, segment kp 2.0    B2+BD  compl  99.0 tol1  99.5 cost  -124.55 EFC 1.347 RF bess kp1.5 32.85 kp2 27.78 RF ev kp1.5 24.60 | cost+RF1.5 -91.92
+two-stage, segment kp 2.0    REB-S  compl  97.5 tol1  99.0 cost  -117.09 EFC 1.254 RF bess kp1.5 29.66 kp2 24.35 RF ev kp1.5 25.04 | cost+RF1.5 -87.64
+   REB-S-B2+BD compl -1.5 [-3.2, +0.2]; p=0.25 cost +7.46 [+6.42, +8.50]; p=1.91e-06 RF bess -3.19 [-3.63, -2.75]; p=1.91e-06 EFC -0.093 [-0.103, -0.083]; p=1.91e-06
+two-stage default B1 EFC 2.019 RF bess kp1.1/1.5/2.0 55.65 46.21 38.31 eq6 deg 0.323 RF ev kp1.5 23.44 cost -134.03
+two-stage default B2+BD EFC 1.999 RF bess kp1.1/1.5/2.0 55.12 45.81 38.06 eq6 deg 0.32 RF ev kp1.5 24.44 cost -132.48
+two-stage default REB-S EFC 1.944 RF bess kp1.1/1.5/2.0 53.68 44.8 37.46 eq6 deg 0.311 RF ev kp1.5 24.88 cost -127.74
+  REB-S-B2+BD RF bess kp1.5 -1.01 [-1.22, -0.80]; p=1.91e-06 kp2 -0.60 [-0.73, -0.47]; p=1.91e-06 RF ev +0.44 [+0.31, +0.56]; p=1.91e-06 cost +4.73 [+3.80, +5.67]; p=1.91e-06
+rolling default B1 EFC 1.765 RF bess kp1.1/1.5/2.0 48.9 42.07 36.03 eq6 deg 0.282 RF ev kp1.5 23.2 cost -131.84
+rolling default B2+BD EFC 1.753 RF bess kp1.1/1.5/2.0 48.55 41.81 35.84 eq6 deg 0.28 RF ev kp1.5 24.33 cost -129.47
+rolling default REB-S EFC 1.72 RF bess kp1.1/1.5/2.0 47.88 41.41 35.68 eq6 deg 0.275 RF ev kp1.5 24.81 cost -124.61
+  REB-S-B2+BD RF bess kp1.5 -0.40 [-0.66, -0.15]; p=0.00365 kp2 -0.17 [-0.38, +0.05]; p=0.133 RF ev +0.48 [+0.33, +0.62]; p=3.62e-05 cost +4.86 [+3.82, +5.90]; p=3.81e-06
+C1 10 EV / 2 BESS mean solve 0.241 sd across seeds 0.051 max 0.48 completion 100.0 nonopt 0
+C1 100 EV / 20 BESS mean solve 6.483 sd across seeds 1.118 max 11.41 completion 98.8 nonopt 0
+C1 160 EV / 32 BESS mean solve 18.407 sd across seeds 6.323 max 47.38 completion 98.5 nonopt 0
+C1 20 EV / 4 BESS mean solve 0.591 sd across seeds 0.059 max 0.76 completion 99.0 nonopt 0
+C1 200 EV / 40 BESS mean solve 36.273 sd across seeds 15.847 max 92.97 completion 98.6 nonopt 0
+C1 40 EV / 8 BESS mean solve 1.414 sd across seeds 0.319 max 2.71 completion 100.0 nonopt 0
+C1 80 EV / 16 BESS mean solve 3.908 sd across seeds 0.625 max 6.89 completion 98.0 nonopt 0
+C1 80 EV / 32 BESS mean solve 6.483 sd across seeds 1.836 max 14.31 completion 99.5 nonopt 0
+C1 80 EV / 8 BESS mean solve 3.016 sd across seeds 0.221 max 3.84 completion 98.25 nonopt 0

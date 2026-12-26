@@ -1,3 +1,5 @@
+import os
+ROOT = os.path.dirname(os.path.abspath(__file__))
 import pandas as pd
 import numpy as np
 import matplotlib
@@ -7,7 +9,7 @@ import matplotlib.pyplot as plt
 NAVY = "#1F3864"
 
 # --- SoC-spoofing-only ablation ---
-df = pd.read_csv("/home/claude/reb_s_code/results/soc_only_ablation_summary.csv").set_index("method")
+df = pd.read_csv(os.path.join(ROOT, "results/soc_only_ablation_summary.csv")).set_index("method")
 order = ["Unaware (baseline)", "Margin only (no reconstruction)", "Reconstruction only (no margin)", "Margin + reconstruction (full REB-S)"]
 df = df.reindex(order)
 short_labels = ["Unaware", "Margin only", "Reconstruction\nonly", "Margin +\nreconstruction"]
@@ -21,11 +23,11 @@ ax.set_ylabel("EV completion rate (%)")
 ax.set_ylim(80, 105)
 ax.set_title("SoC-spoofing-only attack (no departure-time\nmanipulation): isolating eq. (13)'s contribution")
 plt.tight_layout()
-plt.savefig("/home/claude/reb_s_code/figures/soc_only_ablation.png", dpi=200, bbox_inches="tight")
+plt.savefig(os.path.join(ROOT, "figures/soc_only_ablation.png"), dpi=200, bbox_inches="tight")
 print("saved soc_only_ablation.png")
 
 # --- tau_cap sweep ---
-df2 = pd.read_csv("/home/claude/reb_s_code/results/tau_cap_sweep_summary.csv")
+df2 = pd.read_csv(os.path.join(ROOT, "results/tau_cap_sweep_summary.csv"))
 fig2, axes = plt.subplots(1, 2, figsize=(9, 3.8))
 axes[0].errorbar(df2.tau_cap_hours, df2.completion_mean, yerr=df2.completion_std,
                   marker="o", color=NAVY, linewidth=2, capsize=4)
@@ -41,5 +43,5 @@ axes[1].set_title("(b) Violations vs. trust bound")
 axes[1].grid(alpha=0.3)
 
 plt.tight_layout()
-plt.savefig("/home/claude/reb_s_code/figures/tau_cap_sweep.png", dpi=200, bbox_inches="tight")
+plt.savefig(os.path.join(ROOT, "figures/tau_cap_sweep.png"), dpi=200, bbox_inches="tight")
 print("saved tau_cap_sweep.png")

@@ -1,9 +1,11 @@
+import os
+ROOT = os.path.dirname(os.path.abspath(__file__))
 import pandas as pd
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 
-df = pd.read_csv("/home/claude/reb_s_code/results/table3_sensitivity_raw.csv")
+df = pd.read_csv(os.path.join(ROOT, "results/table3_sensitivity_raw.csv"))
 
 fig, axes = plt.subplots(1, 2, figsize=(10, 4))
 
@@ -26,5 +28,5 @@ axes[1].grid(alpha=0.3)
 axes[1].legend(loc='lower right', fontsize=9)
 
 plt.tight_layout()
-plt.savefig('/home/claude/reb_s_code/figures/sensitivity_intensity.png', dpi=200, bbox_inches='tight')
+plt.savefig(os.path.join(ROOT, "figures/sensitivity_intensity.png"), dpi=200, bbox_inches='tight')
 print('saved sensitivity_intensity.png')

@@ -1,0 +1,17 @@
+two-stage B2+BD tc 0 noattack cost-oracle +0.01 [-0.00, +0.03]; p=0.25 V2G -0.16 | attack compl 99.0 unmet 0.09
+two-stage REB-S tc 0 noattack cost-oracle +1.48 [+1.43, +1.54]; p=1.91e-06 V2G -0.16 | attack compl 97.5 unmet 0.19
+two-stage B2+BD tc 2 noattack cost-oracle +0.01 [-0.00, +0.03]; p=0.25 V2G -0.16 | attack compl 89.5 unmet 5.55
+two-stage REB-S tc 2 noattack cost-oracle +1.48 [+1.43, +1.54]; p=1.91e-06 V2G -0.16 | attack compl 88.0 unmet 4.66
+two-stage B2+BD tc 4 noattack cost-oracle +0.01 [-0.00, +0.03]; p=0.25 V2G -0.16 | attack compl 88.5 unmet 7.37
+two-stage REB-S tc 4 noattack cost-oracle +1.48 [+1.43, +1.54]; p=1.91e-06 V2G -0.16 | attack compl 88.0 unmet 6.55
+two-stage B2+BD tc 8 noattack cost-oracle +0.00 [+0.00, +0.00]; p=nan V2G 0.0 | attack compl 88.0 unmet 8.51
+two-stage REB-S tc 8 noattack cost-oracle +1.47 [+1.42, +1.52]; p=1.91e-06 V2G -0.0 | attack compl 87.0 unmet 7.84
+rolling B2+BD tc 0 noattack cost-oracle +0.06 [-0.06, +0.18]; p=0.13 V2G 0.0 | attack compl 93.0 unmet 0.35
+rolling REB-S tc 0 noattack cost-oracle +1.20 [+1.10, +1.29]; p=1.91e-06 V2G -0.01 | attack compl 99.5 unmet 0.14
+rolling B2+BD tc 2 noattack cost-oracle +0.03 [-0.02, +0.07]; p=0.243 V2G 0.0 | attack compl 83.0 unmet 6.35
+rolling REB-S tc 2 noattack cost-oracle +1.21 [+1.10, +1.32]; p=1.91e-06 V2G -0.01 | attack compl 91.0 unmet 3.39
+rolling B2+BD tc 4 noattack cost-oracle +0.10 [-0.06, +0.26]; p=0.818 V2G 0.0 | attack compl 80.0 unmet 10.47
+rolling REB-S tc 4 noattack cost-oracle +1.20 [+1.09, +1.30]; p=1.91e-06 V2G -0.01 | attack compl 89.0 unmet 7.11
+rolling B2+BD tc 8 noattack cost-oracle +0.12 [-0.02, +0.27]; p=0.365 V2G 0.0 | attack compl 79.5 unmet 12.85
+rolling REB-S tc 8 noattack cost-oracle +1.18 [+1.08, +1.29]; p=1.91e-06 V2G -0.01 | attack compl 87.0 unmet 8.1
+nominal cost two-stage -133.60321571226137 rolling -131.76296151502288

@@ -11,6 +11,8 @@ Produces a rich case-study figure for one representative attacked EV:
 All data below comes from an actual run of simulate.run_day; nothing is
 illustrative/hand-drawn.
 """
+import os
+ROOT = os.path.dirname(os.path.abspath(__file__))
 import numpy as np
 import torch
 import matplotlib
@@ -135,5 +137,5 @@ lines2, labels2 = ax2b.get_legend_handles_labels()
 axes[2].legend(lines1 + lines2, labels1 + labels2, loc="upper left", fontsize=8, ncol=1)
 
 plt.tight_layout()
-plt.savefig("/home/claude/reb_s_code/figures/case_study_trace.png", dpi=200, bbox_inches="tight")
+plt.savefig(os.path.join(ROOT, "figures/case_study_trace.png"), dpi=200, bbox_inches="tight")
 print("saved case study trace, target EV:", target, "attack coverage steps:", int(coverage_per_ev[target]))
